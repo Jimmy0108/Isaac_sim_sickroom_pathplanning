@@ -34,7 +34,7 @@
 
 ### 🚀 先從這裡開始
 
-<table width="100%">
+<table align="center">
   <tr>
     <td width="50%"><strong>🧭 病房 V7 與 T35</strong><br><a href="docs/ward-v7/README.md">整合文件</a><br><sub>Isaac Sim 場景、T35 雙導航、排障與下載</sub></td>
     <td width="50%"><strong>🎮 安裝與操作</strong><br><a href="docs/OPERATION.md">操作指南</a><br><sub>安裝、四方向操作、建圖與拖曳 B 點</sub></td>
@@ -47,7 +47,7 @@
 
 ### 📚 文件與紀錄
 
-<table width="100%">
+<table align="center">
   <tr>
     <td width="50%"><strong>🧪 驗證結果</strong><br><a href="docs/VALIDATION.md">驗證狀態</a><br><sub>檢查項目、實跑證據與目前界線</sub></td>
     <td width="50%"><strong>🛠️ 問題追蹤</strong><br><a href="docs/ISSUES_AND_EVIDENCE.md">問題與處理紀錄</a><br><sub>已知問題、證據與修正位置</sub></td>
