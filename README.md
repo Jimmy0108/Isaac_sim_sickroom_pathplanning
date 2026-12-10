@@ -1,6 +1,23 @@
-# Isaac Sim 病房 AMR 建圖與路徑規劃
+<div align="center">
 
-📎 主要參考來源：[目前導航程式](navigation/v66/)、[架構與演算法](docs/ARCHITECTURE.md)、[參數表](docs/PARAMETERS.md)、[驗證狀態](docs/VALIDATION.md)、[Isaac Sim 官方文件](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/)
+# Isaac Sim 病房 AMR
+## 建圖與路徑規劃
+
+<p>技術報告｜V66 Continuous Navigation 2.0</p>
+
+<p>
+  <a href="navigation/v66/"><strong>目前導航程式</strong></a>
+  ·
+  <a href="docs/ARCHITECTURE.md">架構與演算法</a>
+  ·
+  <a href="docs/PARAMETERS.md">參數表</a>
+  ·
+  <a href="docs/VALIDATION.md">驗證狀態</a>
+  ·
+  <a href="https://docs.isaacsim.omniverse.nvidia.com/6.0.1/">Isaac Sim 官方文件</a>
+</p>
+
+</div>
 
 本專案是在 NVIDIA Isaac Sim 中實作的純 Python 差速車 AMR 研究環境，聚焦於病房場景的建圖、定位、全域路徑規劃、局部追蹤與模擬證據保存。倉庫同時保存目前 V66 Continuous Navigation 2.0、歷史版本、車體 USD、實驗資料與驗證文件。
 
