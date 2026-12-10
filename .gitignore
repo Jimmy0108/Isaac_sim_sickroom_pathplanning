@@ -15,6 +15,11 @@
 **/*.py[cod]
 **/.env
 **/.env.*
+**/*.key
+**/*.pem
+**/*.pfx
+**/.backups/
+**/runs/
 **/node_modules/
 **/.venv/
 **/test_outputs/

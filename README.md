@@ -6,7 +6,7 @@
 <p>純 Python 差速車研究專案，聚焦於 Isaac Sim 中的病房 AMR 建圖、定位與連續導航。</p>
 
 <p>
-  <a href="navigation/v66"><strong>目前版本：V66 Continuous Navigation 2.0</strong></a>
+  <a href="docs/ward-v7/README.md"><strong>目前整合：CustomRobot v3 病房 V7／T35 雙導航</strong></a>
   ·
   <a href="docs/OPERATION.md">操作指南</a>
   ·
@@ -15,7 +15,9 @@
 
 </div>
 
-目前主程式為 **V66 Continuous Navigation 2.0**。它沿用 V66 輪組介面與 SLAM，加入優先連續行駛搜尋、CG 候選平滑和曲率速度包絡。這是差速驅動的論文啟發變體；離線回放已通過，Isaac Sim 的完整動態驗收仍須按版本分別確認。
+目前病房整合版由 Isaac Sim 模擬 CustomRobot v3 與六輪底盤，T35 執行建圖、定位與路徑規劃。T35 選項 4 使用 Nav2 Smac 2D＋RPP，選項 5 使用自訂 V66 2.4。場景包、示範影片、啟動順序與問題追蹤見 [病房 V7 發布文件](docs/ward-v7/README.md)。
+
+歷史 [V66 Continuous Navigation 2.0](navigation/v66) 可用作純 Python 差速導航的重現基準，包含 SLAM、連續行駛搜尋、CG 平滑及離線回放。
 
 > **目前狀態**　離線規劃與回放已完成；實機／完整 Isaac Sim 動態結果請以[驗證狀態](docs/VALIDATION.md)及各版本紀錄為準。
 
@@ -34,7 +36,7 @@
 
 <table>
   <tr>
-    <td width="50%"><strong>🧭 目前完整導航程式</strong><br><a href="navigation/v66">navigation/v66</a><br><sub>V66 Continuous Navigation 2.0 的主要入口</sub></td>
+    <td width="50%"><strong>🧭 病房 V7 與 T35</strong><br><a href="docs/ward-v7/README.md">整合文件</a><br><sub>Isaac Sim 場景、T35 雙導航、排障與下載</sub></td>
     <td width="50%"><strong>🎮 安裝與操作</strong><br><a href="docs/OPERATION.md">操作指南</a><br><sub>安裝、四方向操作、建圖與拖曳 B 點</sub></td>
   </tr>
   <tr>
