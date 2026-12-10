@@ -1,0 +1,41 @@
+{
+  "release": "ward-v7-2026.12.10",
+  "assets": [
+    {
+      "name": "ward-v7-isaac-20261210.zip",
+      "role": "完整病房 USD、資產及新版 Isaac Sim 啟動腳本",
+      "size": 113497651,
+      "sha256": "03d6bc1932a9d6c318ac62389a6b1571ce9e94c989f48c26991aeaaed8c46c75"
+    },
+    {
+      "name": "ward-v7-nav2-preview-20261210.zip",
+      "role": "已安裝病房的 Isaac Sim 側單獨畫線修補",
+      "size": 8498,
+      "sha256": "0a51c6a020f98db1c1a6887efff00171f5d0ecb8625505c242cb5cbdb741007a"
+    },
+    {
+      "name": "ward-v7-t35-20261210.zip",
+      "role": "T35 Humble 雙導航來源、profile 與操作文件",
+      "size": 89835,
+      "sha256": "b06d0fab202929a93a52c27a44494b3e664a915bd514f63c8795160b527ec417"
+    },
+    {
+      "name": "ward-navigation-demo-20261210.mp4",
+      "role": "12 月 10 日病房行車／導航畫面，裁去介面",
+      "size": 4199783,
+      "sha256": "c9bb78af3d6bd997899892656876396370b25e70827a250cd6736539ed7b4016"
+    },
+    {
+      "name": "ward-motion-demo-20261209.mp4",
+      "role": "12 月 9 日移動示範，裁去介面",
+      "size": 3348134,
+      "sha256": "a4849173615dbc13d3a061812fa990be3b9c59f8565c63b78b6ba0fc2a1ecf75"
+    },
+    {
+      "name": "ward-rollover-excerpt-20261208.mp4",
+      "role": "12 月 8 日歷史翻覆片段，裁去介面",
+      "size": 967899,
+      "sha256": "d30ddf92d5d9726a75feda00d5ba5e8306d0be4366a004fad434c14a4d86d21e"
+    }
+  ]
+}
