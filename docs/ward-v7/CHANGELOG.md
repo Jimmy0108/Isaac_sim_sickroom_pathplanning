@@ -11,4 +11,4 @@
 
 ## 2026-12-10｜輔助輪啟動修正
 
-- 修正同一個 Isaac Sim 程序內重開病房 USD 時，因上一輪 USD Stage 失效而中斷啟動的問題。保留 180 Hz 與輔助輪設定，已通過 OpenUSD 離線測試，實機啟動待複驗。[問題與解法](TROUBLESHOOTING.md)
+- 修正同一個 Isaac Sim 程序內重開病房 USD 時，因上一輪 USD Stage 失效而中斷啟動的問題。保留 180 Hz 與輔助輪設定，已通過 OpenUSD 離線測試，使用者重跑後恢復連線，T35 自檢通過雙向 relay、`/clock` 及 `/scan`。[問題與解法](TROUBLESHOOTING.md)

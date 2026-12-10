@@ -24,7 +24,9 @@ python3 t35_start.py --one-terminal --new-map \
   --vehicle-profile ward_vehicle_profile.customrobot_v3.json
 ~~~
 
-`WARD_A6000_HOST` 指向 Isaac Sim 主機。T35 本身改 IP 時，Isaac Sim 的 `WARD_T35_HOST` 隨之調整。兩端使用相同場景版本和車體 profile，UDP 來源與目的埠依部署都為 `17662`。
+`WARD_A6000_HOST` 指向 Isaac Sim 主機。T35 本身改 IP 時，Isaac Sim 的 `WARD_T35_HOST` 隨之調整。兩端使用相同場景版本，UDP 來源與目的埠依部署都為 `17662`。
+
+Isaac Sim 讀取 `V66_T35_DualNav_Ward/ward_vehicle_profile.json`，上面的 T35 指令選用 `ward_vehicle_profile.customrobot_v3.json`。同步時比對完整 JSON 內容。修改加速度或其他欄位後，要讓兩端重新載入，再查看該輪 `runs/<run_id>/selfcheck.log`。正常情況會通過 `A6000 雙向連線與場景`、`/clock` 與 `/scan`。
 
 選 `1` Isaac 面板、`2` WASD 或 `3` 搖桿，掃圖後停穩，按 `M` 驗收與儲存。保留地圖 YAML、其 `image:` 指向的影像及場景來源檔。要保留掃圖歷程，另保存成功產生的 `.posegraph` 與 `.data`。
 
