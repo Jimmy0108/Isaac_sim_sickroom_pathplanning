@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "scene_id": "V7_sickroom",
+  "robot_prim": "/World/AGV_configured_v66",
+  "articulation_prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link",
+  "base_prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link",
+  "left_joint_prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint",
+  "right_joint_prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint",
+  "left_joint": "right_wheel_joint",
+  "right_joint": "left_wheel_joint",
+  "left_sign": -1,
+  "right_sign": -1,
+  "wheel_radius_m": 0.08,
+  "wheel_track_m": 0.476966828,
+  "footprint_xy_m": [
+    [
+      -0.493,
+      -0.500
+    ],
+    [
+      0.493,
+      -0.500
+    ],
+    [
+      0.493,
+      0.500
+    ],
+    [
+      -0.493,
+      0.500
+    ]
+  ],
+  "lidar_prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/WardLaserMount",
+  "lidar_frame": "laser",
+  "scan_beams": 720,
+  "scan_min_range_m": 0.1,
+  "scan_max_range_m": 12.0,
+  "max_v": 0.9,
+  "max_w": 0.45,
+  "nav2_cruise_speed": 0.9,
+  "linear_acceleration": 0.2,
+  "linear_deceleration": 0.5,
+  "angular_acceleration": 0.8,
+  "camera_prim": "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/head_camera/color_camera",
+  "base_front_sign": -1
+}
