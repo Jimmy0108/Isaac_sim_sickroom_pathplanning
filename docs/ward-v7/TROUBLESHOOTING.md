@@ -23,3 +23,11 @@
 - 先看同一輪的 `selfcheck.log`、`relay.log`、`control.log`、`map.log`，導航看 `nav2.log` 或 `v66.log`。留存 run 目錄、地圖 YAML、車臂姿態、步頻和起終點位姿。
 - 若復現車身抬起，以同一起點與姿態記錄偏航、左右目標與實測輪速、煞車時間和距離、車身離地及右後轉向。固定錨點、輪胎與地板有效摩擦、Contact／Rest Offset 和 solver 迭代依生效值核對。
 - 發布影片只保留病房與機器人視窗。翻覆片段是歷史視覺紀錄，逐步物理事件以實驗 JSONL 為準。
+
+## 2026-12-10｜Isaac Sim 重開場景後，輔助輪設定中斷啟動
+
+- **症狀。** Script Editor 在 `[WARD AUDIT]` 後出現 `ArgumentError: Stage.GetSessionLayer(Stage)`，堆疊指向 `ward_stabilize_casters.py:53` 的 `remove_override()`。啟動在 relay 開始監聽前停止，因此 T35 即使通過網路檢查也無法完成這一輪配對。
+- **原因。** 原版用 Python 全域狀態保留上一輪輔助輪覆寫及其 USD Stage。切換或重開 USD 後，Kit 可讓上一輪 Stage 失效。新版啟動時若透過舊 Stage 取 session layer，OpenUSD 的 Python 綁定會拒絕這個失效的物件。
+- **立即恢復。** 完整結束 Isaac Sim 程序再開啟病房 USD，讓程序清除舊的 Python 狀態。停止時間軸後執行 `start_customrobot_navigation.py`。
+- **單檔修正。** 在 `Ward_CustomRobot_v3.usd` 同一層替換 `ward_stabilize_casters.py`。新覆寫直接保存 session layer。清除新版覆寫時透過保存的 layer 移除子層，遇到舊版覆寫時只在目前 session layer 找對應的子層 ID。若寫入新覆寫失敗，移除新插入的子層。
+- **驗收。** OpenUSD 25.11 離線測試通過失效 Stage、同場景重跑、切換場景、清除覆寫與 180 Hz 屬性讀回。測試替代了 PhysX API，Isaac Sim 實機仍需在 Stop 時重跑啟動器，看到 `[WARD STABILITY] 180 Hz` 及 `[WARD LINK] Isaac Sim listening UDP 17662` 後按 Play，再執行 T35 自檢。物理設定沿用 180 Hz、0.005 kg·m² 與 45 rad/s。
