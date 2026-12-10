@@ -7,6 +7,7 @@
 | 場景 ZIP、畫線更新、實驗影片 | [GitHub Release](https://github.com/Jimmy0108/Isaac_sim_sickroom_pathplanning/releases/tag/ward-v7-2026.12.10) |
 | 安裝、配對、新圖、舊圖和 Send B | [操作手冊](OPERATION.md) |
 | 連線、RViz、建圖、翻覆和無畫線 | [問題與解法](TROUBLESHOOTING.md) |
+| 翻覆原始 JSONL、T35 日誌、地圖與稽核資料 | [實驗資料索引](../../evidence/ward-v7/) |
 | 程式入口、ROS 資料流及導航演算法 | [架構與參數](ARCHITECTURE.md) |
 | 版本進度與實測範圍 | [更動紀錄](CHANGELOG.md) |
 | 發布檔案用途與雜湊 | [發布資產清單](RELEASE_ASSETS.json) |

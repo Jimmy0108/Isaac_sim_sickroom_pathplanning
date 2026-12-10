@@ -23,7 +23,7 @@
 
 - 先看同一輪的 `selfcheck.log`、`relay.log`、`control.log`、`map.log`，導航看 `nav2.log` 或 `v66.log`。留存 run 目錄、地圖 YAML、車臂姿態、步頻和起終點位姿。
 - 若復現車身抬起，以同一起點與姿態記錄偏航、左右目標與實測輪速、煞車時間和距離、車身離地及右後轉向。固定錨點、輪胎與地板有效摩擦、Contact／Rest Offset 和 solver 迭代依生效值核對。
-- 發布影片只保留病房與機器人視窗。翻覆片段是歷史視覺紀錄，逐步物理事件以實驗 JSONL 為準。
+- 翻覆片段可定位可見事件。對照 [逐步物理 JSONL](../../evidence/ward-v7/rollover/)、[Kit 偵測與時間對照](../../evidence/ward-v7/isaac-kit/) 及 [T35 工作階段索引](../../evidence/ward-v7/t35-runs/) 查輪速、接觸衝量和控制狀態。
 
 ## 2026-12-10｜Isaac Sim 重開場景後，輔助輪設定中斷啟動
 
