@@ -1,0 +1,572 @@
+{
+  "archive_sha256": "a8602837270ef48811cc2a56b856bf9de826f2c3d72520dcd2517c1d368c9e7c",
+  "members_verified": 51,
+  "m_per_unit": 1.0,
+  "kg_per_unit": 1.0,
+  "up_axis": "Z",
+  "stage_fps": 24.0,
+  "stage_tcps": 60.0,
+  "physics_scenes": {
+    "/PhysicsScene": {}
+  },
+  "base_mass": 90.0,
+  "total_mass": 159.47863969020545,
+  "chassis_z": 0.00572602547272183,
+  "articulation": {},
+  "floor": {
+    "path": "/World/Colider_01/floor",
+    "z_min": -0.1139999985694888,
+    "z_max": -2.636779683484747e-16,
+    "material": null,
+    "authored": {
+      "physics:approximation": "none",
+      "physics:collisionEnabled": true
+    }
+  },
+  "nearby_floor_colliders": [
+    {
+      "path": "/World/Colider_01/floor",
+      "lo": [
+        -4.394463529334431,
+        -5.098585669402091,
+        -0.1139999985694888
+      ],
+      "hi": [
+        4.371179456975153,
+        3.667057316907494,
+        -2.636779683484747e-16
+      ],
+      "collision_geometry": {
+        "physics:approximation": "none"
+      }
+    },
+    {
+      "path": "/World/Colider_01/sickroomOBJ/bed/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_001",
+      "lo": [
+        -2.858751370957262,
+        -4.133587249558733,
+        -0.19744226803829124
+      ],
+      "hi": [
+        0.43965056069186864,
+        -0.7597416949584072,
+        1.1636302625628936
+      ],
+      "collision_geometry": {
+        "physics:approximation": "none"
+      },
+      "near_ground_mesh_vertices": 1044,
+      "minimum_planar_vertex_distance_to_wheel_mm": {
+        "drive_left_ros": 1474.0134936462111,
+        "drive_right_ros": 1373.8569289410127,
+        "front_left_caster": 1580.362185050321,
+        "front_right_caster": 1653.2105277275705,
+        "rear_left_caster": 1093.343595143299,
+        "rear_right_caster": 1196.392761508832
+      }
+    }
+  ],
+  "wheels": {
+    "drive_left_ros": {
+      "body": "right_drive_wheel_link",
+      "joint_name": "right_wheel_joint",
+      "joint": {
+        "axis": "Y",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_usd_chassis": [
+          0.0,
+          -0.23848341405391693,
+          0.07999999821186066
+        ],
+        "drive": {
+          "damping": 100.0,
+          "stiffness": 0.0,
+          "max_force": 5.0,
+          "type": "force"
+        }
+      },
+      "radius": 0.08,
+      "height": 0.055,
+      "collision_enabled": true,
+      "clearance_to_floor_mm": 5.726025472722093,
+      "material": {
+        "path": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/PhysicsMaterials/Wheel",
+        "static": 0.699999988079071,
+        "dynamic": 0.6000000238418579,
+        "mode": null,
+        "binding": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/wheel_contact_collider.material:binding:physics"
+      },
+      "center_world": [
+        0.6231580153869838,
+        -2.1936253687086973,
+        0.08572602368458249
+      ],
+      "contact_lowest_world_z": 0.005726023684582485,
+      "mesh_floor_gap_mm": 5.726023684582748,
+      "local_xy": [
+        0.0,
+        -0.23848341405391715
+      ],
+      "collider_values": {
+        "physics:collisionEnabled": true
+      },
+      "mass_kg": 2.0,
+      "body_values": {},
+      "wheel_colliders": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/wheel_contact_collider"
+      ]
+    },
+    "drive_right_ros": {
+      "body": "left_drive_wheel_link",
+      "joint_name": "left_wheel_joint",
+      "joint": {
+        "axis": "Y",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_usd_chassis": [
+          0.0,
+          0.23848341405391693,
+          0.07999999821186066
+        ],
+        "drive": {
+          "damping": 100.0,
+          "stiffness": 0.0,
+          "max_force": 5.0,
+          "type": "force"
+        }
+      },
+      "radius": 0.08,
+      "height": 0.055,
+      "collision_enabled": true,
+      "clearance_to_floor_mm": 5.726025472722093,
+      "material": {
+        "path": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/PhysicsMaterials/Wheel",
+        "static": 0.699999988079071,
+        "dynamic": 0.6000000238418579,
+        "mode": null,
+        "binding": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/wheel_contact_collider.material:binding:physics"
+      },
+      "center_world": [
+        0.6231580153869838,
+        -1.7166585406008632,
+        0.08572602368458249
+      ],
+      "contact_lowest_world_z": 0.005726023684582485,
+      "mesh_floor_gap_mm": 5.726023684582748,
+      "local_xy": [
+        0.0,
+        0.23848341405391693
+      ],
+      "collider_values": {
+        "physics:collisionEnabled": true
+      },
+      "mass_kg": 2.0,
+      "body_values": {},
+      "wheel_colliders": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/wheel_contact_collider"
+      ]
+    },
+    "front_left_caster": {
+      "body": "front_left_caster_wheel_link",
+      "joint_name": "front_left_caster_wheel_joint",
+      "joint": {
+        "axis": "Y",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_usd_chassis": [
+          0.20449999906122684,
+          0.1979999989271164,
+          0.03150000423192978
+        ],
+        "drive": null
+      },
+      "radius": 0.0315,
+      "height": 0.019262928306058,
+      "collision_enabled": true,
+      "clearance_to_floor_mm": 5.726025472722093,
+      "material": {
+        "path": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/PhysicsMaterials/CasterWheel",
+        "static": 0.25,
+        "dynamic": 0.20000000298023224,
+        "mode": null,
+        "binding": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/wheel_contact_collider.material:binding:physics"
+      },
+      "swivel_joint": {
+        "axis": "Z",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_usd_chassis": [
+          0.23149999976158142,
+          0.1979999989271164,
+          0.09254545718431473
+        ],
+        "drive": null
+      },
+      "center_world": [
+        0.8276580200361461,
+        -1.7571419557276637,
+        0.03722602597936131
+      ],
+      "contact_lowest_world_z": 0.00572602597936131,
+      "mesh_floor_gap_mm": 5.726025979361574,
+      "local_xy": [
+        0.2045000046491623,
+        0.1979999989271164
+      ],
+      "wheel_center_ahead_of_swivel_mm": 26.99999511241913,
+      "collider_values": {
+        "physics:collisionEnabled": true
+      },
+      "mass_kg": 0.30000001192092896,
+      "body_values": {},
+      "wheel_colliders": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/wheel_contact_collider"
+      ]
+    },
+    "front_right_caster": {
+      "body": "front_right_caster_wheel_link",
+      "joint_name": "front_right_caster_wheel_joint",
+      "joint": {
+        "axis": "Y",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_usd_chassis": [
+          0.20449999906122684,
+          -0.1969999969005587,
+          0.03150000423192978
+        ],
+        "drive": null
+      },
+      "radius": 0.0315,
+      "height": 0.019262928306058,
+      "collision_enabled": true,
+      "clearance_to_floor_mm": 5.726025472722093,
+      "material": {
+        "path": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/PhysicsMaterials/CasterWheel",
+        "static": 0.25,
+        "dynamic": 0.20000000298023224,
+        "mode": null,
+        "binding": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/wheel_contact_collider.material:binding:physics"
+      },
+      "swivel_joint": {
+        "axis": "Z",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_usd_chassis": [
+          0.23149999976158142,
+          -0.19699999690055847,
+          0.09254545718431473
+        ],
+        "drive": null
+      },
+      "center_world": [
+        0.8276580200361461,
+        -2.152141951555339,
+        0.03722602597936131
+      ],
+      "contact_lowest_world_z": 0.00572602597936131,
+      "mesh_floor_gap_mm": 5.726025979361574,
+      "local_xy": [
+        0.2045000046491623,
+        -0.1969999969005587
+      ],
+      "wheel_center_ahead_of_swivel_mm": 26.99999511241913,
+      "collider_values": {
+        "physics:collisionEnabled": true
+      },
+      "mass_kg": 0.30000001192092896,
+      "body_values": {},
+      "wheel_colliders": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/wheel_contact_collider"
+      ]
+    },
+    "rear_left_caster": {
+      "body": "rear_left_caster_wheel_link",
+      "joint_name": "rear_left_caster_wheel_joint",
+      "joint": {
+        "axis": "Y",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_usd_chassis": [
+          -0.28399999998509884,
+          0.19750000536441803,
+          0.03150000423192978
+        ],
+        "drive": null
+      },
+      "radius": 0.0315,
+      "height": 0.019262928306058,
+      "collision_enabled": true,
+      "clearance_to_floor_mm": 5.726025472722093,
+      "material": {
+        "path": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/PhysicsMaterials/CasterWheel",
+        "static": 0.25,
+        "dynamic": 0.20000000298023224,
+        "mode": null,
+        "binding": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/wheel_contact_collider.material:binding:physics"
+      },
+      "swivel_joint": {
+        "axis": "Z",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_usd_chassis": [
+          -0.25699999928474426,
+          0.19750000536441803,
+          0.09254545718431473
+        ],
+        "drive": null
+      },
+      "center_world": [
+        0.3391580060886592,
+        -1.757641949290362,
+        0.03722602597936131
+      ],
+      "contact_lowest_world_z": 0.00572602597936131,
+      "mesh_floor_gap_mm": 5.726025979361574,
+      "local_xy": [
+        -0.2840000092983246,
+        0.19750000536441803
+      ],
+      "wheel_center_ahead_of_swivel_mm": 27.000010013580322,
+      "collider_values": {
+        "physics:collisionEnabled": true
+      },
+      "mass_kg": 0.30000001192092896,
+      "body_values": {},
+      "wheel_colliders": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/wheel_contact_collider"
+      ]
+    },
+    "rear_right_caster": {
+      "body": "rear_right_caster_wheel_link",
+      "joint_name": "rear_right_caster_wheel_joint",
+      "joint": {
+        "axis": "Y",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_usd_chassis": [
+          -0.28399999998509884,
+          -0.19750000536441825,
+          0.03150000423192978
+        ],
+        "drive": null
+      },
+      "radius": 0.0315,
+      "height": 0.019262928306058,
+      "collision_enabled": true,
+      "clearance_to_floor_mm": 5.726025472722093,
+      "material": {
+        "path": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/PhysicsMaterials/CasterWheel",
+        "static": 0.25,
+        "dynamic": 0.20000000298023224,
+        "mode": null,
+        "binding": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/wheel_contact_collider.material:binding:physics"
+      },
+      "swivel_joint": {
+        "axis": "Z",
+        "limits": [
+          null,
+          null
+        ],
+        "enabled": true,
+        "axis_usd_chassis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_usd_chassis": [
+          -0.25699999928474426,
+          -0.19750000536441803,
+          0.09254545718431473
+        ],
+        "drive": null
+      },
+      "center_world": [
+        0.3391580060886592,
+        -2.1526419600191984,
+        0.03722602597936131
+      ],
+      "contact_lowest_world_z": 0.00572602597936131,
+      "mesh_floor_gap_mm": 5.726025979361574,
+      "local_xy": [
+        -0.2840000092983246,
+        -0.19750000536441825
+      ],
+      "wheel_center_ahead_of_swivel_mm": 27.000010013580322,
+      "collider_values": {
+        "physics:collisionEnabled": true
+      },
+      "mass_kg": 0.30000001192092896,
+      "body_values": {},
+      "wheel_colliders": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/wheel_contact_collider"
+      ]
+    }
+  },
+  "other_colliders_near_floor": [
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L/f4_link3_L/f4_link3_1/f4_link3_1",
+      0.03341017665302974
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R/f4_link3_R/f4_link3_1/f4_link3_1_1",
+      0.033410176653029824
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L/f2_link3_L/f2_link3_1/f2_link3_1",
+      0.033601838444671114
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R/f2_link3_R/f2_link3_1/f2_link3_1_1",
+      0.03360183844467119
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L/f3_link3_L/f3_link3_1/f3_link3_1",
+      0.04342930287153547
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R/f3_link3_R/f3_link3_1/f3_link3_1_1",
+      0.04342930287153553
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L/f1_link3_L/f1_link3_1/f1_link3_1",
+      0.04414688231418761
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R/f1_link3_R/f1_link3_1/f1_link3_1_1",
+      0.04414688231418768
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L/f2_link2_1/f2_link2_1",
+      0.0487679347517025
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R/f2_link2_1/f2_link2_1_1",
+      0.04876793475170258
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L/f4_link2_1/f4_link2_1",
+      0.048769759801916605
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R/f4_link2_1/f4_link2_1_1",
+      0.048769759801916675
+    ],
+    [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/center",
+      0.05172602547272208
+    ],
+    [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/front_lower",
+      0.05172602717145447
+    ],
+    [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/rear_lower",
+      0.05172602717145447
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L/f3_link2_1/f3_link2_1",
+      0.05803988299846896
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R/f3_link2_1/f3_link2_1_1",
+      0.05803988299846902
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L/f1_link2_1/f1_link2_1",
+      0.0581846532538189
+    ],
+    [
+      "/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R/f1_link2_1/f1_link2_1_1",
+      0.05818465325381897
+    ],
+    [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/front_bumper",
+      0.06072602580799823
+    ],
+    [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/rear_bumper",
+      0.06072602580799823
+    ]
+  ],
+  "profile": {
+    "wheel_track_m": 0.476966828,
+    "max_v": 0.9,
+    "linear_acceleration": 0.2,
+    "max_w": 0.45,
+    "linear_deceleration": 0.5
+  }
+}
