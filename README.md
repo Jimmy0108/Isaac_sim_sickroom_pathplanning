@@ -84,7 +84,7 @@ flowchart LR
 
 ## 雙人協作
 
-**一個任務開一個短期分支，另一人負責審查。** `main` 保存整合版本。先在 Issue 寫下負責人、基準版本、預期行為和驗收條件。跨車型功能在兩個倉庫各開 PR，互貼連結，分別驗證。
+**一個任務開一個短期分支，可自行合併或請同學審查。** `main` 保存整合版本。先在 Issue 寫下負責人、基準版本、預期行為和驗收條件。跨車型功能在兩個倉庫各開 PR，互貼連結，分別驗證。
 
 | 工作 | 分支範例 | 審查重點 |
 | --- | --- | --- |
@@ -127,8 +127,8 @@ git push -u origin HEAD
 ### 3. 審查與合併
 
 1. **作者**在 GitHub 選 **Pull requests → New pull request**，base 選 `main`，compare 選自己的分支。依範本附上基準比較、重跑步驟和回復方式。尚未完成可先開 Draft。
-2. **另一人**在 **Files changed** 檢查差異並重跑關鍵案例，從 **Review changes** 選 **Request changes** 或 **Approve**。作者修正後推回同一分支。
-3. **合併者**確認 `ward` 通過、討論已解決，並取得另一位有寫入權者核准。變更內容後須重新審查。若主線已更新，先用 **Update branch** 或在工作分支執行 `git fetch origin`、`git merge origin/main`，解完衝突後測試並推送。最後選 **Squash and merge**，確認標題能說明這次變更。
+2. **互審為選用**。你們可以自由推送工作分支。若改動煞車、關節或碰撞設定，建議請同學在 **Files changed** 檢查差異並重跑關鍵案例，從 **Review changes** 選 **Request changes** 或 **Approve**。作者修正後推回同一分支。
+3. **合併者**確認 `ward` 通過、討論已解決，即可自行合併。主線禁止直接推送，不要求他人核准。若有正式的變更要求，先處理再合併。若主線已更新，先用 **Update branch** 或在工作分支執行 `git fetch origin`、`git merge origin/main`，解完衝突後測試並推送。最後選 **Squash and merge**，確認標題能說明這次變更。
 4. **合併後**用 **Delete branch** 清理該次短期分支，保留研究資料分支。兩人都回到本機主線同步。正式實驗另記實際驗證的提交，合併後重測再標記版本。
 
 ```bash
