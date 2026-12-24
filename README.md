@@ -10,7 +10,7 @@
 [![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](tools/)
 [![V66](https://img.shields.io/badge/V66-2.4-724A95)](navigation/t35/v66_24/)
 
-[安裝與操作](docs/ward-v7/OPERATION.md) · [架構與參數](docs/ward-v7/ARCHITECTURE.md) · [排除故障](docs/ward-v7/TROUBLESHOOTING.md) · [重現實驗](docs/ward-v7/REPRODUCIBILITY.md) · [版本紀錄](CHANGELOG.md)
+[安裝與操作](docs/ward-v7/OPERATION.md) · [架構與參數](docs/ward-v7/ARCHITECTURE.md) · [排除故障](docs/ward-v7/TROUBLESHOOTING.md) · [重現實驗](docs/ward-v7/REPRODUCIBILITY.md) · [雙人協作](#雙人協作) · [版本紀錄](CHANGELOG.md)
 
 <img width="32%" src="docs/ward-v7/media/nav-5.jpg" alt="第 5 秒，車輛在病房左下方"> <img width="32%" src="docs/ward-v7/media/nav-45.jpg" alt="第 45 秒，車輛移向床邊"> <img width="32%" src="docs/ward-v7/media/nav-95.jpg" alt="第 95 秒，車輛靠近病床">
 
@@ -81,3 +81,58 @@ flowchart LR
 - **參與開發**　[提交與檢查流程](CONTRIBUTING.md) · [開發規範](DEVELOPMENT_STANDARDS.md) · [變更紀錄](CHANGELOG.md)
 
 研究引用請註明實際使用的 commit、發布標籤和資料來源。廠商模型及外部資產的使用權限須向各權利人確認。
+
+## 雙人協作
+
+**一個任務開一個短期分支，另一人負責審查。** `main` 保存整合版本。先在 Issue 寫下負責人、基準版本、預期行為和驗收條件。跨車型功能在兩個倉庫各開 PR，互貼連結，分別驗證。
+
+| 工作 | 分支範例 | 審查重點 |
+| --- | --- | --- |
+| 開發者 A 新增演算法 | `feat/adaptive-braking` | 保留既有導航選項，確認速度限制、停車與失聯處理 |
+| 開發者 B 建立測試 | `test/braking-regression` | 同地圖、起點、B 點與朝向，比較前進、倒車與停穩 |
+
+先約定訊號名稱、單位及正負方向。兩人各開自己的任務分支，避免同時編輯同一個 USD。只改實驗輸入重跑時，用新的 session 記錄即可。
+
+### 1. 從最新主線開始
+
+首次使用先安裝 Git LFS 並複製本倉庫。已有本機副本可直接從第二段開始。
+
+```bash
+git lfs install
+git clone https://github.com/Jimmy0108/Isaac_sim_sickroom_pathplanning.git
+cd Isaac_sim_sickroom_pathplanning
+```
+
+```bash
+git status
+git switch main
+git pull --ff-only origin main
+git switch -c feat/adaptive-braking
+```
+
+### 2. 修改、測試、推送
+
+以下以修改既有檔案為例。用 `git add -p` 逐段選擇，新增檔案另用 `git add 檔案路徑`。排除金鑰、私人位址和未整理的日誌。
+
+```bash
+python3 tools/check_ward.py
+git add -p
+git diff --cached
+git commit -m "feat: add adaptive braking as an optional controller"
+git push -u origin HEAD
+```
+
+**驗收證據**　離線檢查涵蓋連結、語法和雙機設定。涉及車體控制時，依[實驗指南](docs/ward-v7/REPRODUCIBILITY.md)驗證 T35 與 Isaac Sim 的連線、TF、行進方向和停車。既有 BrakeLab 資料保留於研究分支，整合時只移入所需程式與測試。 記下測試提交 SHA、物理頻率、初速、煞停距離、Jerk 計算方式與失敗案例。分開標示模擬量測、實機量測、離線計算與估測，未測項目請明列。
+
+### 3. 審查與合併
+
+1. **作者**在 GitHub 選 **Pull requests → New pull request**，base 選 `main`，compare 選自己的分支。依範本附上基準比較、重跑步驟和回復方式。尚未完成可先開 Draft。
+2. **另一人**在 **Files changed** 檢查差異並重跑關鍵案例，從 **Review changes** 選 **Request changes** 或 **Approve**。作者修正後推回同一分支。
+3. **合併者**確認 `ward` 通過、討論已解決，並取得另一位有寫入權者核准。變更內容後須重新審查。若主線已更新，先用 **Update branch** 或在工作分支執行 `git fetch origin`、`git merge origin/main`，解完衝突後測試並推送。最後選 **Squash and merge**，確認標題能說明這次變更。
+4. **合併後**用 **Delete branch** 清理該次短期分支，保留研究資料分支。兩人都回到本機主線同步。正式實驗另記實際驗證的提交，合併後重測再標記版本。
+
+```bash
+git switch main
+git pull --ff-only origin main
+git fetch --prune origin
+```
