@@ -4,6 +4,7 @@
 
 | 要查看的內容 | 入口 |
 | --- | --- |
+| 重現流程、驗證範圍與紀錄表 | [實驗指南](REPRODUCIBILITY.md) |
 | 場景 ZIP、畫線更新、實驗影片 | [GitHub Release](https://github.com/Jimmy0108/Isaac_sim_sickroom_pathplanning/releases/tag/ward-v7-2026.12.10) |
 | 安裝、配對、新圖、舊圖和 Send B | [操作手冊](OPERATION.md) |
 | 連線、RViz、建圖、翻覆和無畫線 | [問題與解法](TROUBLESHOOTING.md) |

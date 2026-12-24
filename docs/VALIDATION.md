@@ -1,5 +1,7 @@
 # 驗證狀態
 
+> 本頁保留歷史版本資料。使用 CustomRobot v3 與 T35 時，請從[病房 V7 文件](ward-v7/README.md)開始。
+
 ## 主程式 2.0
 
 原發布包包含 OFFLINE_VALIDATION.json、INTEGRATION_CHECKS.json、RELEASE_MANIFEST_2_0.json。本次保留其原始位元組及來源雜湊。

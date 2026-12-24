@@ -1,5 +1,7 @@
 # 目前參數與座標
 
+> 本頁保留歷史版本資料。使用 CustomRobot v3 與 T35 時，請從[病房 V7 文件](ward-v7/README.md)開始。
+
 來源為 navigation/v66/v66_nav_config.json 及 assets/v66/vehicle_geometry_config.json。實際啟動仍須讀取匯出的 effective_config 與 effective_physics，檔案中的預設值和場景生效值需分別核對。
 
 ## 車體與輪組

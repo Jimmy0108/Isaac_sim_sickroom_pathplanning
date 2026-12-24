@@ -1,5 +1,7 @@
 # 架構與演算法
 
+> 本頁保留歷史版本資料。使用 CustomRobot v3 與 T35 時，請從[病房 V7 文件](ward-v7/README.md)開始。
+
 ```mermaid
 flowchart TD
   Wheels[實際輪關節角度] --> Odom[差速 Wheel Odom]

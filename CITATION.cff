@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the software and record the exact release or commit used for your experiment."
+type: software
+title: "Isaac Sim 病房 AMR 導航"
+authors:
+  - name: "Isaac_sim_sickroom_pathplanning contributors"
+repository-code: "https://github.com/Jimmy0108/Isaac_sim_sickroom_pathplanning"
+keywords:
+  - Isaac Sim
+  - ROS 2
+  - mobile robotics
+  - navigation
+  - SLAM
