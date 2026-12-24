@@ -1,0 +1,354 @@
+823:  -> 'omni.kit.livestream.app' = { version='^' } selected: [omni.kit.livestream.app-10.4.1]
+826:  -> 'omni.kit.livestream.webrtc' = { version='^' } selected: [omni.kit.livestream.webrtc-10.7.3]
+828:  -> 'omni.kit.livestream.core' = { version='^' } selected: [omni.kit.livestream.core-10.5.0]
+880:  -> 'omni.physx.asset_validator' = { version='^' } selected: [omni.physx.asset_validator-110.4.4]
+949:  -> 'omni.physx.bundle' = { version='^' } selected: [omni.physx.bundle-110.4.4]
+1026:  -> 'omni.physx.asset_validator' = { version='=110.4.4' } selected: [omni.physx.asset_validator-110.4.4]
+1027:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+1030:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1032:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1033:  -> 'omni.physx.vehicle' = { version='=110.4.4' } selected: [omni.physx.vehicle-110.4.4]
+1034:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1037:  -> 'omni.physx.cct' = { version='=110.4.4' } selected: [omni.physx.cct-110.4.4]
+1038:  -> 'omni.physx.camera' = { version='=110.4.4' } selected: [omni.physx.camera-110.4.4]
+1039:  -> 'omni.physx.supportui' = { version='=110.4.4' } selected: [omni.physx.supportui-110.4.4]
+1040:  -> 'omni.physx.graph' = { version='=110.4.4' } selected: [omni.physx.graph-110.4.4]
+1046:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+1052:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1061:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1068:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1071:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1076:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1081:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1082:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1088:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1089:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1090:  -> 'omni.physx.vehicle' = { version='=110.4.4' } selected: [omni.physx.vehicle-110.4.4]
+1091:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1096:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1097:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1098:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1108:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1111:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1115:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1145:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1148:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1388:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+1393:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1397:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1532:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+1915:  -> 'omni.physx.commands' = { version='~110.4' } selected: [omni.physx.commands-110.4.4]
+1921:  -> 'omni.physx' = { version='~110.4' } selected: [omni.physx-110.4.4]
+2061:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2192:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2274:  -> 'omni.physx.commands' = { version='^' } selected: [omni.physx.commands-110.4.4]
+2277:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+2560:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2625:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+2668:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2712:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2824:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2941:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3000:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3012:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3027:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3036:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3045:  -> 'omni.physx.ui' = { version='=110.4.4' optional=true  } selected: [omni.physx.ui-110.4.4]
+3051:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+3060:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3096:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3205:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3314:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3329:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3848:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3859:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3869:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3880:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3889:  -> 'omni.physx.cooking' = { version='=110.4.4' } selected: [omni.physx.cooking-110.4.4]
+3890:  -> 'omni.physx.foundation' = { version='=110.4.4' } selected: [omni.physx.foundation-110.4.4]
+3895:  -> 'omni.physx.foundation' = { version='=110.4.4' } selected: [omni.physx.foundation-110.4.4]
+3903:  -> 'omni.physx.gpu' = { version='=110.4.4' } selected: [omni.physx.gpu-110.4.4]
+5731: 2026-12-08T13:16:08Z [13,143ms] [Info] [omni.physx.foundation.plugin] IOptionalCuda: CUDA already initialized by another component (1 device(s) visible pre-init); skipping cuInit.
+5732: 2026-12-08T13:16:08Z [13,143ms] [Info] [omni.physx.foundation.plugin] IOptionalCuda: CUDA available (1 device, 48511 MiB device memory).
+5733: 2026-12-08T13:16:08Z [13,143ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+5734: 2026-12-08T13:16:08Z [13,143ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: CUDA device 0 found via Driver API.
+5735: 2026-12-08T13:16:08Z [13,143ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: cudaDeviceCheck result: GPU available (cached for process lifetime).
+5760: 2026-12-08T13:16:08Z [13,160ms] [Info] [omni.physx.plugin]
+5790: 2026-12-08T13:16:08Z [13,176ms] [Info] [omni.physx.tensors.plugin] omni.physx.tensors tensorsInit() starting...
+5792: 2026-12-08T13:16:08Z [13,176ms] [Info] [omni.physx.tensors.plugin] Registered simulation backend 'physx'
+5900:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+5909:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+5920:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+5923:  -> 'omni.physx.cooking' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cooking-110.4.4]
+5924:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+5932:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+5942:  -> 'omni.physx.gpu' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.gpu-110.4.4]
+9096:  -> 'omni.physx' = { version='~110.4' } selected: [omni.physx-110.4.4]
+9097:  -> 'omni.physx.commands' = { version='~110.4' } selected: [omni.physx.commands-110.4.4]
+9233:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9362:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9447:  -> 'omni.physx.commands' = { version='^' } selected: [omni.physx.commands-110.4.4]
+9448:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+9730:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9794:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+9838:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9879:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9982:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10112:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10170:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10185:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+10196:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+10207:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10216:  -> 'omni.physx.ui' = { version='=110.4.4' optional=true  } selected: [omni.physx.ui-110.4.4]
+10239:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+10240:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+10269:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+10377:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10485:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10500:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+11018:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+11098:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+11107:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+11118:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+11121:  -> 'omni.physx.cooking' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cooking-110.4.4]
+11122:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+11130:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+11140:  -> 'omni.physx.gpu' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.gpu-110.4.4]
+12709: 2026-12-08T13:16:18Z [22,872ms] [Info] [omni.physxdemos] https://omniverse-content-staging.s3.us-west-2.amazonaws.com/DoNotDelete/PhysicsDemoAssets/Versioned/
+13859: 2026-12-08T13:16:18Z [23,325ms] [Info] [omni.kit.livestream.webrtc.plugin] Processed static resize of video stream to 1440x900
+13860: 2026-12-08T13:16:18Z [23,325ms] [Info] [omni.kit.livestream.webrtc.plugin] Starting WebRTC stream with dynamic resizing allowed, which could result in inferior streaming performance.
+13866: 2026-12-08T13:16:18Z [23,537ms] [Info] [omni.kit.livestream.app.plugin] Started primary stream server on signal port 49200 and stream port 48100
+13905: 2026-12-08T13:16:18Z [23,619ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+13906: 2026-12-08T13:16:18Z [23,620ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+13907: 2026-12-08T13:16:18Z [23,620ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+13908: 2026-12-08T13:16:18Z [23,620ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Retained primary CUDA context 0x616ada6038a0 for device ordinal 0.
+15893:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+15922:  -> 'omni.kit.livestream.app' = { version='^' } selected: [omni.kit.livestream.app-10.4.1]
+15926:  -> 'omni.kit.livestream.webrtc' = { version='^' } selected: [omni.kit.livestream.webrtc-10.7.3]
+15929:  -> 'omni.kit.livestream.core' = { version='^' } selected: [omni.kit.livestream.core-10.5.0]
+16011:  -> 'omni.physx.asset_validator' = { version='^' } selected: [omni.physx.asset_validator-110.4.4]
+16012:  -> 'omni.physx.bundle' = { version='^' } selected: [omni.physx.bundle-110.4.4]
+16132:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16133:  -> 'omni.physx.asset_validator' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.asset_validator-110.4.4]
+16134:  -> 'omni.physx.camera' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.camera-110.4.4]
+16135:  -> 'omni.physx.cct' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cct-110.4.4]
+16136:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+16137:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16138:  -> 'omni.physx.graph' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.graph-110.4.4]
+16139:  -> 'omni.physx.supportui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.supportui-110.4.4]
+16140:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16141:  -> 'omni.physx.vehicle' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.vehicle-110.4.4]
+16162:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16163:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+16164:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16172:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16173:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16182:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16183:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16184:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16190:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16191:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16192:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16193:  -> 'omni.physx.vehicle' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.vehicle-110.4.4]
+16198:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16199:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16200:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16210:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16211:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16218:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16248:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16249:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16502:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16503:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+16504:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16641:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17033:  -> 'omni.physx' = { version='~110.4' } selected: [omni.physx-110.4.4]
+17034:  -> 'omni.physx.commands' = { version='~110.4' } selected: [omni.physx.commands-110.4.4]
+17170:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17299:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17384:  -> 'omni.physx.commands' = { version='^' } selected: [omni.physx.commands-110.4.4]
+17385:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+17667:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17731:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+17775:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17816:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17919:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18049:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18108:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18123:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+18134:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+18145:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18154:  -> 'omni.physx.ui' = { version='=110.4.4' optional=true  } selected: [omni.physx.ui-110.4.4]
+18177:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+18178:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+18207:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+18315:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18423:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18438:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18956:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+19036:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+19045:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+19056:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+19059:  -> 'omni.physx.cooking' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cooking-110.4.4]
+19060:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+19068:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+19078:  -> 'omni.physx.gpu' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.gpu-110.4.4]
+20629: 2026-12-08T13:16:41Z [45,840ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing 11 signaling headers
+20630: 2026-12-08T13:16:41Z [45,933ms] [Info] [omni.kit.livestream.webrtc.plugin] Processed static resize of video stream to 2560x1440
+20631: 2026-12-08T13:16:41Z [45,933ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 2560x1440
+20632: 2026-12-08T13:16:41Z [46,015ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvStreamer
+20633: 2026-12-08T13:16:41Z [46,016ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: resize
+20634: 2026-12-08T13:16:41Z [46,016ms] [Warning] [omni.kit.livestream.webrtc.plugin] Processing dynamic resize of video stream with desired extents 2560x1343 that are invalid so they have been adjusted to 2560x1342 in order to satisfy all the following criteria:
+20640: 2026-12-08T13:16:41Z [46,017ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: config
+20641: 2026-12-08T13:16:41Z [46,024ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 2560x1342
+20642: 2026-12-08T13:16:41Z [46,124ms] [Info] [omni.kit.livestream.webrtc.plugin] Client connected to WebRTC server
+20643: 2026-12-08T13:16:41Z [46,512ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvGridSvc:NGS
+20665: 2026-12-08T13:16:54Z [58,682ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+20666: 2026-12-08T13:16:54Z [58,682ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+20667: 2026-12-08T13:16:54Z [58,682ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+20706: 2026-12-08T13:17:32Z [96,711ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD RUNTIME] self-mask loaded | sha256=89dc274a201e | /workspace/WORKSPACE_ID/V7_Ward_CustomRobot_v3_ROS2_GroundZ0_ViewportFix/V66_T35_DualNav_Ward/ward_isaac_runtime.py
+20707: 2026-12-08T13:17:32Z [96,711ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS usd_composition | active USD references resolve
+20708: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS physics_scene | ['/PhysicsScene']
+20709: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS articulation_candidates | ['/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link']
+20710: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS revolute_joint_candidates | ['/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/rear_right_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link/rear_left_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/rear_left_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/front_right_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/front_left_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link/rear_right_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link/front_left_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link/front_right_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint', '/World/AGV_configured_v66/CustomRobot_v3/Physics/turret_joint', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint4_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint5_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint6_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint7_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint0_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint4_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint5_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint6_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint7_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint0_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/neck_yaw', '/World/AGV_configured_v66/CustomRobot_v3/Physics/neck_pitch']
+20711: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS collision_geometry | 93 collision prims
+20712: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS sensor_candidates | ['/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Lidar_2D']
+20713: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS camera_candidates | ['/World/sickroom_01/Cameras/camera_0', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/left_wrist_camera/color_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/left_wrist_camera/depth_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/right_wrist_camera/color_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/right_wrist_camera/depth_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/head_camera/color_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/head_camera/depth_camera', '/OmniverseKit_Persp', '/OmniverseKit_Front', '/OmniverseKit_Right', '/OmniverseKit_Top']
+20714: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS units_and_axis | 1 m/unit, Z up (expected metres, Z up)
+20715: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.ros2.bridge
+20716: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.core.nodes
+20717: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.robot.wheeled_robots
+20718: 2026-12-08T13:17:32Z [96,718ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.sensors.physics.nodes
+20719: 2026-12-08T13:17:32Z [96,719ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.sensors.experimental.physics
+20720: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS old_motor_writers | []
+20721: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS articulation | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link
+20722: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS base | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link
+20723: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS robot_scope | /World/AGV_configured_v66
+20724: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS left_wheel_joint | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint | USD/ROS name=right_wheel_joint | sign=-1
+20725: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS left_wheel_drive | angular drive on /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint
+20726: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] INFO left axis=Y body0=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link')] body1=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link')]
+20727: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS right_wheel_joint | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint | USD/ROS name=left_wheel_joint | sign=-1
+20728: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS right_wheel_drive | angular drive on /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint
+20729: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] INFO right axis=Y body0=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link')] body1=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link')]
+20730: 2026-12-08T13:17:32Z [96,726ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS wheel_track_and_side | measured 0.4770 m, configured 0.4770 m; expected left +Y
+20731: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS collision_envelope | base bounds min=[-0.44899999988079076, -0.2800000011920929, 0.0], max=[0.44899999988079076, 0.2800000011920929, 1.7385000061523168]; footprint covers XY
+20732: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS left_wheel_radius | measured 0.08 m, configured 0.08 m; a missing cylinder radius requires manual measurement
+20733: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS right_wheel_radius | measured 0.08 m, configured 0.08 m; a missing cylinder radius requires manual measurement
+20734: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS lidar_mount | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/WardLaserMount
+20735: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS lidar_type_and_sweep | Xform | expected full instantaneous sweep
+20736: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PENDING wheel radius/track and left/right signs must match measured drive geometry.
+20737: 2026-12-08T13:17:32Z [96,734ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PENDING verify contact, no self-hits, +v/+w and stationary rotation against a wall.
+20747: 2026-12-08T13:17:32Z [97,081ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Action Graph ready: /World/WardROS_Runtime_0e30aa5f7f68. Press Play, then run T35.
+20748: 2026-12-08T13:17:32Z [97,081ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Initial mode disabled. Verify contact, wheel directions, and scan alignment.
+20749: 2026-12-08T13:17:32Z [97,094ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD LINK] Isaac Sim listening UDP 17662
+20751: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_002/Circle_002_Material_0/Circle_002_Material_0
+20752: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/bed/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_001
+20753: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/anesthesia_machine/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_003
+20754: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/cabinet/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_002
+20755: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_04/Cube_053
+20756: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_03/Cube_052
+20757: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_05/Cube_054
+20758: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_01/Cube_050
+20759: 2026-12-08T13:17:37Z [102,542ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_02/Cube_051
+20762: 2026-12-08T13:17:37Z [102,654ms] [Warning] [isaacsim.core.experimental.prims.impl.articulation] DOF types mismatch: USD ([<DofType.Invalid: 255>, <DofType.Rotation: 0>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Rotation: 0>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>]) != Physics tensor ([<DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>])
+20767: 2026-12-08T13:17:37Z [102,656ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+20768: 2026-12-08T13:17:37Z [102,656ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+21249: 2026-12-08T13:17:38Z [102,921ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD SCAN] 720 beams, self masked=225, external=495
+21416: 2026-12-08T13:18:25Z [149,695ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Travel pose reached. The articulation drives are holding the targets.
+21498: 2026-12-08T13:18:56Z [181,342ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Select a navigation mode on T35 and wait for standstill.
+21499: 2026-12-08T13:19:03Z [188,459ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Select a navigation mode on T35 and wait for standstill.
+21500: 2026-12-08T13:19:05Z [190,259ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Select a navigation mode on T35 and wait for standstill.
+21501: 2026-12-08T13:19:05Z [190,460ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Select a navigation mode on T35 and wait for standstill.
+21502: 2026-12-08T13:39:12Z [1,397,486ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: resize
+21503: 2026-12-08T13:39:12Z [1,397,486ms] [Warning] [omni.kit.livestream.webrtc.plugin] Processing dynamic resize of video stream with desired extents 2048x1055 that are invalid so they have been adjusted to 2048x1054 in order to satisfy all the following criteria:
+21509: 2026-12-08T13:39:12Z [1,397,496ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 2048x1054
+21510: 2026-12-08T13:39:20Z [1,404,758ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: resize
+21511: 2026-12-08T13:39:20Z [1,404,758ms] [Warning] [omni.kit.livestream.webrtc.plugin] Processing dynamic resize of video stream with desired extents 2560x1343 that are invalid so they have been adjusted to 2560x1342 in order to satisfy all the following criteria:
+21517: 2026-12-08T13:39:20Z [1,404,763ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 2560x1342
+21518: 2026-12-08T13:39:23Z [1,407,953ms] [Info] [isaacsim.core.simulation_manager.plugin] onStop: Cleared time samples
+21524: 2026-12-08T13:39:23Z [1,407,980ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+21525: 2026-12-08T13:39:23Z [1,407,981ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+21526: 2026-12-08T13:39:23Z [1,407,981ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+22012: 2026-12-08T13:39:24Z [1,409,050ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_002/Circle_002_Material_0/Circle_002_Material_0
+22013: 2026-12-08T13:39:24Z [1,409,052ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/bed/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_001
+22014: 2026-12-08T13:39:24Z [1,409,054ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/anesthesia_machine/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_003
+22015: 2026-12-08T13:39:24Z [1,409,055ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/cabinet/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_002
+22016: 2026-12-08T13:39:24Z [1,409,055ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_04/Cube_053
+22017: 2026-12-08T13:39:24Z [1,409,055ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_03/Cube_052
+22018: 2026-12-08T13:39:24Z [1,409,055ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_05/Cube_054
+22019: 2026-12-08T13:39:24Z [1,409,055ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_01/Cube_050
+22020: 2026-12-08T13:39:24Z [1,409,055ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_02/Cube_051
+22022: 2026-12-08T13:39:24Z [1,409,132ms] [Warning] [isaacsim.core.experimental.prims.impl.articulation] DOF types mismatch: USD ([<DofType.Invalid: 255>, <DofType.Rotation: 0>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Rotation: 0>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>]) != Physics tensor ([<DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>])
+22031: 2026-12-08T13:39:24Z [1,409,136ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+22032: 2026-12-08T13:39:24Z [1,409,136ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+22556: 2026-12-08T13:39:33Z [1,417,854ms] [Info] [isaacsim.core.simulation_manager.plugin] onStop: Cleared time samples
+22561: 2026-12-08T13:39:33Z [1,417,878ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+22562: 2026-12-08T13:39:33Z [1,417,878ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+22563: 2026-12-08T13:39:33Z [1,417,878ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+23052: 2026-12-08T13:39:35Z [1,420,433ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD RUNTIME] self-mask loaded | sha256=89dc274a201e | /workspace/WORKSPACE_ID/V7_Ward_CustomRobot_v3_ROS2_GroundZ0_ViewportFix/V66_T35_DualNav_Ward/ward_isaac_runtime.py
+23053: 2026-12-08T13:39:35Z [1,420,444ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS usd_composition | active USD references resolve
+23054: 2026-12-08T13:39:35Z [1,420,449ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS physics_scene | ['/PhysicsScene']
+23055: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS articulation_candidates | ['/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link']
+23056: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS revolute_joint_candidates | ['/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/rear_right_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link/rear_left_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/rear_left_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/front_right_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/front_left_caster_wheel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link/rear_right_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link/front_left_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link/front_right_caster_swivel_joint', '/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint', '/World/AGV_configured_v66/CustomRobot_v3/Physics/turret_joint', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint4_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint5_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint6_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint7_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint0_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint1_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint2_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint3_R', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint4_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint5_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint6_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/arm_joint7_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/wrist_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint0_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/index_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/middle_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/little_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/ring_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint1_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint2_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/thumb_joint3_L', '/World/AGV_configured_v66/CustomRobot_v3/Physics/neck_yaw', '/World/AGV_configured_v66/CustomRobot_v3/Physics/neck_pitch']
+23057: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS collision_geometry | 93 collision prims
+23058: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS sensor_candidates | ['/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Lidar_2D']
+23059: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS camera_candidates | ['/World/sickroom_01/Cameras/camera_0', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/left_wrist_camera/color_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/left_wrist_camera/depth_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/right_wrist_camera/color_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/right_wrist_camera/depth_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/head_camera/color_camera', '/World/AGV_configured_v66/CustomRobot_v3/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/head_camera/depth_camera', '/OmniverseKit_Persp', '/OmniverseKit_Front', '/OmniverseKit_Right', '/OmniverseKit_Top']
+23060: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS units_and_axis | 1 m/unit, Z up (expected metres, Z up)
+23061: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.ros2.bridge
+23062: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.core.nodes
+23063: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.robot.wheeled_robots
+23064: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.sensors.physics.nodes
+23065: 2026-12-08T13:39:35Z [1,420,450ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS extension | isaacsim.sensors.experimental.physics
+23066: 2026-12-08T13:39:35Z [1,420,456ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS old_motor_writers | []
+23067: 2026-12-08T13:39:35Z [1,420,456ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS articulation | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link
+23068: 2026-12-08T13:39:35Z [1,420,456ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS base | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link
+23069: 2026-12-08T13:39:35Z [1,420,456ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS robot_scope | /World/AGV_configured_v66
+23070: 2026-12-08T13:39:35Z [1,420,456ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS left_wheel_joint | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint | USD/ROS name=right_wheel_joint | sign=-1
+23071: 2026-12-08T13:39:35Z [1,420,456ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS left_wheel_drive | angular drive on /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint
+23072: 2026-12-08T13:39:35Z [1,420,457ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] INFO left axis=Y body0=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link')] body1=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link')]
+23073: 2026-12-08T13:39:35Z [1,420,457ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS right_wheel_joint | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint | USD/ROS name=left_wheel_joint | sign=-1
+23074: 2026-12-08T13:39:35Z [1,420,457ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS right_wheel_drive | angular drive on /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint
+23075: 2026-12-08T13:39:35Z [1,420,457ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] INFO right axis=Y body0=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link')] body1=[Sdf.Path('/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link')]
+23076: 2026-12-08T13:39:35Z [1,420,457ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS wheel_track_and_side | measured 0.4770 m, configured 0.4770 m; expected left +Y
+23077: 2026-12-08T13:39:35Z [1,420,463ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS collision_envelope | base bounds min=[-0.44899999988079076, -0.2800000011920929, 0.0], max=[0.44899999988079076, 0.2800000011920929, 1.7385000061523168]; footprint covers XY
+23078: 2026-12-08T13:39:35Z [1,420,464ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS left_wheel_radius | measured 0.08 m, configured 0.08 m; a missing cylinder radius requires manual measurement
+23079: 2026-12-08T13:39:35Z [1,420,464ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS right_wheel_radius | measured 0.08 m, configured 0.08 m; a missing cylinder radius requires manual measurement
+23080: 2026-12-08T13:39:35Z [1,420,464ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS lidar_mount | /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/WardLaserMount
+23081: 2026-12-08T13:39:35Z [1,420,464ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PASS lidar_type_and_sweep | Xform | expected full instantaneous sweep
+23082: 2026-12-08T13:39:35Z [1,420,464ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PENDING wheel radius/track and left/right signs must match measured drive geometry.
+23083: 2026-12-08T13:39:35Z [1,420,464ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD AUDIT] PENDING verify contact, no self-hits, +v/+w and stationary rotation against a wall.
+23093: 2026-12-08T13:39:35Z [1,420,637ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Action Graph ready: /World/WardROS_Runtime_d7748419eedf. Press Play, then run T35.
+23094: 2026-12-08T13:39:35Z [1,420,637ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Initial mode disabled. Verify contact, wheel directions, and scan alignment.
+23095: 2026-12-08T13:39:35Z [1,420,650ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD LINK] Isaac Sim listening UDP 17662
+23097: 2026-12-08T13:39:38Z [1,423,668ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_002/Circle_002_Material_0/Circle_002_Material_0
+23098: 2026-12-08T13:39:38Z [1,423,669ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/bed/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_001
+23099: 2026-12-08T13:39:38Z [1,423,671ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/anesthesia_machine/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_003
+23100: 2026-12-08T13:39:38Z [1,423,671ms] [Info] [omni.physx.plugin] Double sided attribute not supported in physics on a triangle mesh /World/Colider_01/sickroomOBJ/cabinet/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_002
+23101: 2026-12-08T13:39:38Z [1,423,672ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_04/Cube_053
+23102: 2026-12-08T13:39:38Z [1,423,672ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_03/Cube_052
+23103: 2026-12-08T13:39:38Z [1,423,672ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_05/Cube_054
+23104: 2026-12-08T13:39:38Z [1,423,672ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_01/Cube_050
+23105: 2026-12-08T13:39:38Z [1,423,672ms] [Info] [omni.physx.plugin] ConvexMesh not GPU compatible, fall back to CPU, Object path: /World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_02/Cube_051
+23107: 2026-12-08T13:39:39Z [1,423,744ms] [Warning] [isaacsim.core.experimental.prims.impl.articulation] DOF types mismatch: USD ([<DofType.Invalid: 255>, <DofType.Rotation: 0>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Rotation: 0>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>, <DofType.Invalid: 255>]) != Physics tensor ([<DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>, <DofType.Rotation: 0>])
+23116: 2026-12-08T13:39:39Z [1,423,748ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+23117: 2026-12-08T13:39:39Z [1,423,748ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+23594: 2026-12-08T13:39:39Z [1,423,910ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD SCAN] 720 beams, self masked=225, external=495
+23752: 2026-12-08T13:40:26Z [1,471,090ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Travel pose reached. The articulation drives are holding the targets.
+23753: 2026-12-08T13:44:20Z [1,705,371ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Goal B queued x=0.382 y=1.092 yaw=1.368 rad
+23806: 2026-12-08T13:45:23Z [1,768,112ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Goal B queued x=-1.079 y=1.923 yaw=-0.016 rad
+23807: 2026-12-08T13:46:39Z [1,843,865ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Goal B queued x=2.011 y=0.853 yaw=-1.695 rad
+23830: 2026-12-08T13:48:58Z [1,982,821ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Goal B queued x=0.946 y=-2.010 yaw=1.311 rad
+23837: 2026-12-08T13:49:36Z [2,021,022ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Select a navigation mode on T35 and wait for standstill.
+23838: 2026-12-08T13:50:05Z [2,050,108ms] [Info] [omni.kit.app._impl] [py stdout]: [WARD] Goal B queued x=-0.416 y=-2.730 yaw=2.574 rad
+23839: 2026-12-08T13:53:21Z [2,246,156ms] [Info] [isaacsim.core.simulation_manager.plugin] onStop: Cleared time samples
+23844: 2026-12-08T13:53:21Z [2,246,184ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+23845: 2026-12-08T13:53:21Z [2,246,184ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+23846: 2026-12-08T13:53:21Z [2,246,184ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+24358: 2026-12-08T13:55:46Z [2,391,022ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+24359: 2026-12-08T13:55:46Z [2,391,022ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+24360: 2026-12-08T13:55:46Z [2,391,022ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+24381: 2026-12-08T13:55:47Z [2,391,733ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+24382: 2026-12-08T13:55:47Z [2,391,749ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+24383: 2026-12-08T13:55:47Z [2,391,766ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+24384: 2026-12-08T13:55:47Z [2,391,783ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+24385: 2026-12-08T13:55:47Z [2,391,799ms] [Info] [omni.kit.livestream.webrtc.plugin] Client disconnected from WebRTC server

@@ -1,0 +1,1831 @@
+{
+  "schema_version": 1,
+  "stage": "/isaac-sim/.local/share/ov/data/AMR_Project/V7_sickroom/ROS_robot_ctrl_v.2.usd",
+  "checks": [
+    {
+      "check": "usd_composition",
+      "result": "FAIL",
+      "detail": [
+        "Could not load sublayer @/isaac-sim/.local/share/ov/data/AMR_Project/sample/UnitsAdjust-c466a98b2efd7a4c29a8f606b91bbe2a.metricsAssembler@ of layer @/isaac-sim/.local/share/ov/data/AMR_Project/V7_sickroom/ROS_robot_ctrl_v.2.usd@; skipping."
+      ]
+    },
+    {
+      "check": "physics_scene",
+      "result": "PASS",
+      "detail": [
+        "/PhysicsScene"
+      ]
+    },
+    {
+      "check": "articulation_candidates",
+      "result": "PASS",
+      "detail": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link",
+        "/World/AGV_configured_v66/robotwitharm_01/Geometry/world"
+      ]
+    },
+    {
+      "check": "revolute_joint_candidates",
+      "result": "PASS",
+      "detail": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/rear_right_caster_wheel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link/rear_left_caster_swivel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/rear_left_caster_wheel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/front_right_caster_wheel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/front_left_caster_wheel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link/rear_right_caster_swivel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link/front_left_caster_swivel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link/front_right_caster_swivel_joint",
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/turret_joint",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint3_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint4_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint5_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint6_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint7_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint0_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint3_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint3_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint3_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint3_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint1_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint2_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint3_R",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint3_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint4_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint5_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint6_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint7_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint0_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint3_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint3_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint3_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint3_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint1_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint2_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint3_L",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/neck_yaw",
+        "/World/AGV_configured_v66/robotwitharm_01/Physics/neck_pitch"
+      ]
+    },
+    {
+      "check": "collision_geometry",
+      "result": "PASS",
+      "detail": "47 collision prims"
+    },
+    {
+      "check": "sensor_candidates",
+      "result": "PASS",
+      "detail": [
+        "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Lidar_2D"
+      ]
+    },
+    {
+      "check": "camera_candidates",
+      "result": "PASS",
+      "detail": [
+        "/World/sickroom_01/Cameras/camera_0",
+        "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/Camera_main",
+        "/OmniverseKit_Persp",
+        "/OmniverseKit_Front",
+        "/OmniverseKit_Right",
+        "/OmniverseKit_Top"
+      ]
+    },
+    {
+      "check": "units_and_axis",
+      "result": "PASS",
+      "detail": "1 m/unit, Z up (expected metres, Z up)"
+    },
+    {
+      "check": "extension",
+      "result": "PASS",
+      "detail": "isaacsim.ros2.bridge"
+    },
+    {
+      "check": "extension",
+      "result": "PASS",
+      "detail": "isaacsim.core.nodes"
+    },
+    {
+      "check": "extension",
+      "result": "PASS",
+      "detail": "isaacsim.robot.wheeled_robots"
+    },
+    {
+      "check": "extension",
+      "result": "PASS",
+      "detail": "isaacsim.sensors.physics.nodes"
+    },
+    {
+      "check": "extension",
+      "result": "PASS",
+      "detail": "isaacsim.sensors.experimental.physics"
+    },
+    {
+      "check": "vehicle_profile",
+      "result": "FAIL",
+      "detail": "Supply ward_vehicle_profile.json; candidates above are suggestions."
+    }
+  ],
+  "scene_profile": null,
+  "measurements": {},
+  "scene_candidates": {
+    "physics_scenes": [
+      "/PhysicsScene"
+    ],
+    "articulation_roots": [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link",
+      "/World/AGV_configured_v66/robotwitharm_01/Geometry/world"
+    ],
+    "joints": {
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/rear_right_caster_wheel_joint": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.33915801540188495,
+          -2.1526419600191984,
+          -4.156992902494925
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link/rear_left_caster_swivel_joint": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.3661580161022395,
+          -1.757641949290362,
+          -4.09594744954254
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/rear_left_caster_wheel_joint": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.33915801540188495,
+          -1.757641949290362,
+          -4.156992902494925
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/left_wheel_joint": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.6231580153869838,
+          -1.7166585406008632,
+          -4.108492908514994
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/front_right_caster_wheel_joint": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.8276580144482106,
+          -2.152141951555339,
+          -4.156992902494925
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/front_left_caster_wheel_joint": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.8276580144482106,
+          -1.7571419557276637,
+          -4.156992902494925
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link/rear_right_caster_swivel_joint": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.3661580161022395,
+          -2.1526419600191984,
+          -4.09594744954254
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link/front_left_caster_swivel_joint": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.8546580151485652,
+          -1.7571419557276637,
+          -4.09594744954254
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link/front_right_caster_swivel_joint": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.8546580151485652,
+          -2.152141951555339,
+          -4.09594744954254
+        ]
+      },
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/right_wheel_joint": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link"
+        ],
+        "anchor_world_stage_units": [
+          0.6231580153869838,
+          -2.1936253687086973,
+          -4.108492908514994
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/turret_joint": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link"
+        ],
+        "anchor_world_stage_units": [
+          0.6970242953107417,
+          -1.9604198808297928,
+          -3.169818466191953
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint1_R": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6969096730502925,
+          -1.6714198803134226,
+          -2.796730701115244
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint2_R": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6968683175740623,
+          -1.567819733930153,
+          -2.7552310855473734
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint3_R": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6968040490853274,
+          -1.4068199008008608,
+          -2.7957316790599647
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint4_R": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6967626936077407,
+          -1.3032197513181496,
+          -2.7542320633728967
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint5_R": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6967097220170319,
+          -1.1705199255421614,
+          -2.7967325526310463
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint6_R": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6966809808450027,
+          -1.0985200390740846,
+          -2.8260828177610855
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint7_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6672790897783475,
+          -0.9685316586757158,
+          -2.7967332991696847
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint1_R": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7030303987420862,
+          -0.7212944525975276,
+          -2.82228421265062
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint2_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6810614851029249,
+          -0.7079868316788697,
+          -2.7967342611217747
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint0_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6657994202325886,
+          -0.6775142951602644,
+          -2.8164639734813686
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint1_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6663282634174857,
+          -0.6327823723919257,
+          -2.760051538805542
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint2_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6472308653004322,
+          -0.6002228430364702,
+          -2.7464805594714887
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint3_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R/f1_link3_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6360280036331147,
+          -0.5767738791257369,
+          -2.737486326045188
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint1_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6844182425914807,
+          -0.6290936435740478,
+          -2.7589513512508588
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint2_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6757004561708642,
+          -0.5929797672232818,
+          -2.7440479867609437
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint3_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R/f2_link3_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6692488131500332,
+          -0.5679739047439067,
+          -2.7344780288707
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint1_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7362129988417666,
+          -0.6391196998185642,
+          -2.765839815469702
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint2_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7488668717647503,
+          -0.603727991848289,
+          -2.7521136470497085
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint3_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R/f3_link3_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7563232362092952,
+          -0.5787601795838585,
+          -2.7430991790257813
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint1_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7139677710730484,
+          -0.6305397546342322,
+          -2.760797245832672
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint2_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7181404074025124,
+          -0.5936016349136075,
+          -2.7459895843142403
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint3_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R/f4_link3_R"
+        ],
+        "anchor_world_stage_units": [
+          0.7216922182459701,
+          -0.5680259788263841,
+          -2.7365279982272557
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint1_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6693666139642049,
+          -0.676421813991306,
+          -2.8283143780533027
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint2_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R/thumb_link2_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6562365824992842,
+          -0.6608139246261724,
+          -2.847442136332806
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint3_R": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R/thumb_link2_R"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R/thumb_link2_R/thumb_link3_R"
+        ],
+        "anchor_world_stage_units": [
+          0.6560791086004049,
+          -0.6472914856967698,
+          -2.8742228861384223
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint1_L": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6971382651473975,
+          -2.2494198382077095,
+          -2.796730701115244
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint2_L": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L"
+        ],
+        "anchor_world_stage_units": [
+          0.697178854918524,
+          -2.3530199848938063,
+          -2.7552310855473734
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint3_L": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6972419334617264,
+          -2.514019818493708,
+          -2.7957316790599647
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint4_L": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6972825232339479,
+          -2.617619968279247,
+          -2.7542320633728967
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint5_L": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L"
+        ],
+        "anchor_world_stage_units": [
+          0.697334514043651,
+          -2.7503197944431226,
+          -2.7967325526310463
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint6_L": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6973627230663103,
+          -2.822319681121658,
+          -2.8260828177610855
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/arm_joint7_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6680636588926921,
+          -2.95233127704847,
+          -2.7967332991696847
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint1_L": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7040105153809779,
+          -3.199540127356423,
+          -2.82228421265062
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/wrist_joint2_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6820521346235778,
+          -3.2128651209966717,
+          -2.7967342611217747
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint0_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6668141775740714,
+          -3.2433497199105736,
+          -2.8164639734813686
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint1_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.667378402473052,
+          -3.288081210383508,
+          -2.760051538805542
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint2_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6483067641379509,
+          -3.3206558351381403,
+          -2.7464805594714887
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/index_joint3_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L/f1_link3_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6371224535439484,
+          -3.344113652908786,
+          -2.737486326045188
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint1_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6854712936842554,
+          -3.2917556293072257,
+          -2.7589513512508588
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint2_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6767820752019661,
+          -3.3278763899210464,
+          -2.7440479867609437
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/middle_joint3_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L/f2_link3_L"
+        ],
+        "anchor_world_stage_units": [
+          0.670350213237644,
+          -3.3528873476731507,
+          -2.7344780288707
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint1_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7372581033616714,
+          -3.2816886077874394,
+          -2.765839815469702
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint2_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7499399663195736,
+          -3.31707029577602,
+          -2.7521136470497085
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/little_joint3_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L/f3_link3_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7574160773730935,
+          -3.342032202424294,
+          -2.7430991790257813
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint1_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7150196690828801,
+          -3.29028614573014,
+          -2.760797245832672
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint2_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7192215212750324,
+          -3.3272209534403268,
+          -2.7459895843142403
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/ring_joint3_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L/f4_link3_L"
+        ],
+        "anchor_world_stage_units": [
+          0.7227935607387989,
+          -3.3527937921296256,
+          -2.7365279982272557
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint1_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6703822343162306,
+          -3.244439379172978,
+          -2.8283143780533027
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint2_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L/thumb_link2_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6572645524253241,
+          -3.2600576491960327,
+          -2.847442136332806
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/thumb_joint3_L": {
+        "axis": "X",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L/thumb_link2_L"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L/thumb_link2_L/thumb_link3_L"
+        ],
+        "anchor_world_stage_units": [
+          0.6571177745010176,
+          -3.2735802084534065,
+          -2.8742228861384223
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/neck_yaw": {
+        "axis": "Z",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link"
+        ],
+        "anchor_world_stage_units": [
+          0.6970242979971908,
+          -1.9604198591304907,
+          -2.2098183936745577
+        ]
+      },
+      "/World/AGV_configured_v66/robotwitharm_01/Physics/neck_pitch": {
+        "axis": "Y",
+        "body0": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link"
+        ],
+        "body1": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link/head"
+        ],
+        "anchor_world_stage_units": [
+          0.6970242979971908,
+          -1.9604198591304907,
+          -2.1598183714718275
+        ]
+      }
+    },
+    "colliders": [
+      "/World/Box_01/Meshes/Sketchfab_model/a0dc61f4bffe4d9ba466d6d1dc0b6b24_3ds/Box001/_DSMeshMatrix/Object_4/Object_0",
+      "/World/Box_01/Meshes/Sketchfab_model/a0dc61f4bffe4d9ba466d6d1dc0b6b24_3ds/Box001/_DSMeshMatrix/Object_5/Object_1",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle/Circle_Material_0/Circle_Material_0",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle/Circle_Material_001_0/Circle_Material_001_0",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle/Circle_Material_002_0/Circle_Material_002_0",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_001/Circle_001_Material_001_0/Circle_001_Material_001_0",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_002/Circle_002_Material_001_0/Circle_002_Material_001_0",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_002/Circle_002_Material_001_0_1/Circle_002_Material_001_0",
+      "/World/Coca_Cola_Can_01/Meshes/Sketchfab_model/cdc348a3a565440293fc025c02124033_fbx/RootNode/Circle_002/Circle_002_Material_0/Circle_002_Material_0",
+      "/World/Colider_01/floor",
+      "/World/Colider_01/bed",
+      "/World/Colider_01/pillow",
+      "/World/Colider_01/wall_e",
+      "/World/Colider_01/wall_s",
+      "/World/Colider_01/trashbin_01",
+      "/World/Colider_01/trashbin_02",
+      "/World/Colider_01/cabinet",
+      "/World/Colider_01/sickroomOBJ/bed/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_001",
+      "/World/Colider_01/sickroomOBJ/anesthesia_machine/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_003",
+      "/World/Colider_01/sickroomOBJ/cabinet/sugarfine_3Dgs7000_densityestim02_sdfnorm02_level03_decim1000000_normalconsistency01_gaussperface1_002",
+      "/World/Colider_01/wall_w",
+      "/World/Colider_01/wall_n_main",
+      "/World/Colider_01/wall_n_1",
+      "/World/Colider_01/celling",
+      "/World/Colider_01/wall_n_2",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link/wheel_contact_collider",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link/wheel_contact_collider",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link/wheel_contact_collider",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link/wheel_contact_collider",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link/wheel_contact_collider",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/center",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/front_lower",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/front_upper",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/rear_lower",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/rear_upper",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/first_deck",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/second_deck",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/front_bumper",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/rear_bumper",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_04/Cube_053",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_03/Cube_052",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_05/Cube_054",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_01/Cube_050",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Collision/enclosure_pentagon_panel_02/Cube_051",
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link/wheel_contact_collider",
+      "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link/head/box_1",
+      "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link/cylinder_1"
+    ],
+    "lidars": [
+      "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link/Lidar_2D"
+    ],
+    "cameras": [
+      "/World/sickroom_01/Cameras/camera_0",
+      "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link/head/head_camera_link/Camera_main",
+      "/OmniverseKit_Persp",
+      "/OmniverseKit_Front",
+      "/OmniverseKit_Right",
+      "/OmniverseKit_Top"
+    ],
+    "motor_writers": [
+      {
+        "path": "/World/ActionGraph/articulation_controller",
+        "targets": [
+          "/World/AGV_configured_v66/robotwitharm_01/Geometry/world"
+        ]
+      },
+      {
+        "path": "/World/ActionGraph/articulation_controller_02",
+        "targets": [
+          "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ]
+      }
+    ],
+    "mass_properties": [
+      {
+        "prim": "/World/Coca_Cola_Can_01",
+        "mass_kg_authored": 0.3499999940395355,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": null
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_wheel_link",
+        "mass_kg_authored": 0.30000001192092896,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_swivel_link",
+        "mass_kg_authored": 0.5,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_left_caster_wheel_link",
+        "mass_kg_authored": 0.30000001192092896,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/left_drive_wheel_link",
+        "mass_kg_authored": 2.0,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_wheel_link",
+        "mass_kg_authored": 0.30000001192092896,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_wheel_link",
+        "mass_kg_authored": 0.30000001192092896,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link",
+        "mass_kg_authored": 60.0,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.18000000715255737
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/rear_right_caster_swivel_link",
+        "mass_kg_authored": 0.5,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_left_caster_swivel_link",
+        "mass_kg_authored": 0.5,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/front_right_caster_swivel_link",
+        "mass_kg_authored": 0.5,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/TZAGV_B02_vendor_v4/TZAGV_B02_root/right_drive_wheel_link",
+        "mass_kg_authored": 2.0,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link",
+        "mass_kg_authored": 40.0,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -2.3752399158638582e-08,
+          8.863789844326675e-07,
+          0.3806079924106598
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link",
+        "mass_kg_authored": 28.758699417114258,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -1.132119996327674e-05,
+          -1.1727899618563242e-05,
+          0.42338499426841736
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link",
+        "mass_kg_authored": 3.602479934692383,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.056533198803663254,
+          4.533379978965968e-06,
+          -0.005858169868588448
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L",
+        "mass_kg_authored": 0.6950820088386536,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          4.5965498429723084e-05,
+          5.4026801080908626e-05,
+          0.034546200186014175
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L",
+        "mass_kg_authored": 1.128600001335144,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          4.9059799493988976e-05,
+          -0.011563800275325775,
+          0.06975050270557404
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L",
+        "mass_kg_authored": 0.9943040013313293,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -3.070860111620277e-05,
+          -0.027096599340438843,
+          0.05534220114350319
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L",
+        "mass_kg_authored": 1.128600001335144,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          4.980909943697043e-05,
+          -0.011563300155103207,
+          0.06975039839744568
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L",
+        "mass_kg_authored": 1.4896399974822998,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.00020026200218126178,
+          -0.03260450065135956,
+          0.0692100003361702
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L",
+        "mass_kg_authored": 1.4144599437713623,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -3.6011099382449174e-06,
+          0.007466080132871866,
+          0.0638393983244896
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L",
+        "mass_kg_authored": 1.6501400470733643,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0065052201971411705,
+          0.03200719878077507,
+          0.10538499802350998
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L",
+        "mass_kg_authored": 0.6537060141563416,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.03786600008606911,
+          -2.4120399899629774e-08,
+          0.08748380094766617
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L",
+        "mass_kg_authored": 0.026982100680470467,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0031850100494921207,
+          0.025595499202609062,
+          0.006622740067541599
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L",
+        "mass_kg_authored": 0.1604209989309311,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.012112399563193321,
+          0.02205369994044304,
+          0.04062449932098389
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L",
+        "mass_kg_authored": 0.007123319897800684,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.00025654901401139796,
+          -0.004188179969787598,
+          0.0024841600097715855
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L",
+        "mass_kg_authored": 0.008286920376121998,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.0059419600293040276,
+          -0.006060940213501453,
+          0.005761419888585806
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L/thumb_link2_L",
+        "mass_kg_authored": 0.007342259865254164,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0038504500407725573,
+          -0.014018099755048752,
+          0.0009151219855993986
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/thumb_rot_link_L/thumb_link1_L/thumb_link2_L/thumb_link3_L",
+        "mass_kg_authored": 0.006852639839053154,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.007616090122610331,
+          -0.011592700146138668,
+          0.004202879965305328
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.01345670036971569,
+          0.006184339988976717,
+          0.014010700397193432
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.008732290007174015,
+          0.0053873201832175255,
+          0.010662100277841091
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f1_link1_L/f1_link2_L/f1_link3_L",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.006145370192825794,
+          -0.0006696609780192375,
+          0.007175830192863941
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.005088279955089092,
+          0.0074782301671803,
+          0.01732340082526207
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.002749050036072731,
+          0.006192150060087442,
+          0.012783899903297424
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f2_link1_L/f2_link2_L/f2_link3_L",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -9.396899986313656e-05,
+          4.316170088713989e-05,
+          0.0091143399477005
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.0004565760027617216,
+          0.008221340365707874,
+          0.01921219937503338
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.0012316500069573522,
+          0.006871469784528017,
+          0.014296500012278557
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f3_link1_L/f3_link2_L/f3_link3_L",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.001525330008007586,
+          0.0004812440020032227,
+          0.009899970144033432
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.004959689918905497,
+          0.008104509674012661,
+          0.018617799505591393
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.004632370080798864,
+          0.006695900112390518,
+          0.013668599538505077
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_left_link/base_link_L/arm_link1_L/arm_link2_L/arm_link3_L/arm_link4_L/arm_link5_L/arm_link6_L/arm_link7_L/wrist_link1_L/palm_link_L/f4_link1_L/f4_link2_L/f4_link3_L",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.005443059839308262,
+          0.0004934470052830875,
+          0.009616379626095295
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link",
+        "mass_kg_authored": 3.602479934692383,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.05651719868183136,
+          -4.727280156657798e-06,
+          -0.005858169868588448
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R",
+        "mass_kg_authored": 0.6950820088386536,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -4.5965498429723084e-05,
+          5.4026801080908626e-05,
+          0.034546200186014175
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R",
+        "mass_kg_authored": 1.128600001335144,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -4.9059799493988976e-05,
+          -0.011563800275325775,
+          0.06975050270557404
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R",
+        "mass_kg_authored": 0.9943040013313293,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          3.070860111620277e-05,
+          -0.027096599340438843,
+          0.05534220114350319
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R",
+        "mass_kg_authored": 1.128600001335144,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -4.980909943697043e-05,
+          -0.011563300155103207,
+          0.06975039839744568
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R",
+        "mass_kg_authored": 1.4896399974822998,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.00020026200218126178,
+          -0.03260450065135956,
+          0.0692100003361702
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R",
+        "mass_kg_authored": 1.4144599437713623,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          3.6011099382449174e-06,
+          0.007466080132871866,
+          0.0638393983244896
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R",
+        "mass_kg_authored": 1.6501400470733643,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.0065052201971411705,
+          0.03200719878077507,
+          0.10538499802350998
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R",
+        "mass_kg_authored": 0.6537060141563416,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.03786600008606911,
+          -2.4120399899629774e-08,
+          0.08748380094766617
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R",
+        "mass_kg_authored": 0.026982100680470467,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.0031850100494921207,
+          0.025595499202609062,
+          0.006622740067541599
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R",
+        "mass_kg_authored": 0.1604209989309311,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.012112399563193321,
+          0.02205369994044304,
+          0.04062449932098389
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R",
+        "mass_kg_authored": 0.007123319897800684,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.00025654901401139796,
+          -0.004188179969787598,
+          0.0024841600097715855
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R",
+        "mass_kg_authored": 0.008286920376121998,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0059419600293040276,
+          -0.006060940213501453,
+          0.005761419888585806
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R/thumb_link2_R",
+        "mass_kg_authored": 0.007342259865254164,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.0038504500407725573,
+          -0.014018099755048752,
+          0.0009151219855993986
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/thumb_rot_link_R/thumb_link1_R/thumb_link2_R/thumb_link3_R",
+        "mass_kg_authored": 0.006852639839053154,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          -0.007616090122610331,
+          -0.011592700146138668,
+          0.004202879965305328
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.01345670036971569,
+          0.006184339988976717,
+          0.014010700397193432
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.008732290007174015,
+          0.0053873201832175255,
+          0.010662100277841091
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f1_link1_R/f1_link2_R/f1_link3_R",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.006145370192825794,
+          -0.0006696609780192375,
+          0.007175830192863941
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.005088279955089092,
+          0.0074782301671803,
+          0.01732340082526207
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.002749050036072731,
+          0.006192150060087442,
+          0.012783899903297424
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f2_link1_R/f2_link2_R/f2_link3_R",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          9.396899986313656e-05,
+          4.316170088713989e-05,
+          0.0091143399477005
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0004565760027617216,
+          0.008221340365707874,
+          0.01921219937503338
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.0012316500069573522,
+          0.006871469784528017,
+          0.014296500012278557
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f3_link1_R/f3_link2_R/f3_link3_R",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.001525330008007586,
+          0.0004812440020032227,
+          0.009899970144033432
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R",
+        "mass_kg_authored": 0.01092000026255846,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.004959689918905497,
+          0.008104509674012661,
+          0.018617799505591393
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R",
+        "mass_kg_authored": 0.005452469922602177,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.004632370080798864,
+          0.006695900112390518,
+          0.013668599538505077
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/lift_right_link/base_link_R/arm_link1_R/arm_link2_R/arm_link3_R/arm_link4_R/arm_link5_R/arm_link6_R/arm_link7_R/wrist_link1_R/palm_link_R/f4_link1_R/f4_link2_R/f4_link3_R",
+        "mass_kg_authored": 0.005115009844303131,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": [
+          0.005443059839308262,
+          0.0004934470052830875,
+          0.009616379626095295
+        ]
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link",
+        "mass_kg_authored": 0.4000000059604645,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": null
+      },
+      {
+        "prim": "/World/AGV_configured_v66/robotwitharm_01/Geometry/world/base_link/turret_link/neck_link/head",
+        "mass_kg_authored": 1.0,
+        "density_kg_m3_authored": null,
+        "center_of_mass_local_authored": null
+      }
+    ]
+  },
+  "legacy_v66_reference": {
+    "wheel_radius_m": 0.08,
+    "wheel_track_m": 0.4769668332689978,
+    "envelope_xyz_m": [
+      0.898,
+      0.5698,
+      0.444
+    ],
+    "source": "docs/PARAMETERS.md (prior geometry; comparison only)"
+  },
+  "runtime_pending": [
+    "measured rigid-body mass/center of mass after USD/PhysX resolves density and defaults",
+    "ground contact and correct positive forward and positive yaw",
+    "laser alignment and zero self hits during stationary rotation",
+    "clock/TF and remote stop verification"
+  ]
+}

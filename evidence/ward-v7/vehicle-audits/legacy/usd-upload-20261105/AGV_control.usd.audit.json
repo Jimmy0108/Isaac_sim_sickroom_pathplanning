@@ -1,0 +1,91 @@
+{
+  "source": "C:\\Users\\jinyu\\Documents\\ChatGPT\\子計畫四\\AGV_control.usd",
+  "sha256": "18d72f288a300131dbba54f378e0fedc22f16459941287b657ae87f8cc1991c8",
+  "default_prim": "/Root",
+  "meters_per_unit": 0.01,
+  "up_axis": "Z",
+  "sublayers": [],
+  "external_references": [],
+  "bodies": [],
+  "colliders": [],
+  "joints": [],
+  "articulation": [],
+  "sensors": [],
+  "graphs": [
+    {
+      "path": "/Root/AGV_DifferentialGraph",
+      "type": "OmniGraph",
+      "schemas": [],
+      "attributes": {},
+      "relationships": {}
+    },
+    {
+      "path": "/Root/AGV_DifferentialGraph/OnPlaybackTick",
+      "type": "OmniGraphNode",
+      "schemas": [],
+      "attributes": {
+        "node:type": "omni.graph.action.OnPlaybackTick",
+        "node:typeVersion": 2
+      },
+      "relationships": {}
+    },
+    {
+      "path": "/Root/AGV_DifferentialGraph/DifferentialController",
+      "type": "OmniGraphNode",
+      "schemas": [],
+      "attributes": {
+        "inputs:angularVelocity": 0.0,
+        "inputs:dt": null,
+        "inputs:execIn": null,
+        "inputs:linearVelocity": 0.0,
+        "inputs:maxAcceleration": null,
+        "inputs:maxAngularAcceleration": null,
+        "inputs:maxAngularSpeed": null,
+        "inputs:maxDeceleration": null,
+        "inputs:maxLinearSpeed": null,
+        "inputs:maxWheelSpeed": null,
+        "inputs:wheelDistance": 0.5139999985694885,
+        "inputs:wheelRadius": 0.09000000357627869,
+        "node:type": "isaacsim.robot.wheeled_robots.DifferentialController",
+        "node:typeVersion": 1
+      },
+      "relationships": {}
+    },
+    {
+      "path": "/Root/AGV_DifferentialGraph/ArticulationController",
+      "type": "OmniGraphNode",
+      "schemas": [],
+      "attributes": {
+        "inputs:effortCommand": null,
+        "inputs:execIn": null,
+        "inputs:jointIndices": null,
+        "inputs:jointNames": null,
+        "inputs:positionCommand": null,
+        "inputs:robotPath": null,
+        "inputs:velocityCommand": null,
+        "node:type": "isaacsim.core.nodes.IsaacArticulationController",
+        "node:typeVersion": 1
+      },
+      "relationships": {
+        "inputs:targetPrim": [
+          "/World/TZAGV_B02_vendor_v4/TZAGV_B02_root/base_link"
+        ]
+      }
+    },
+    {
+      "path": "/Root/AGV_DifferentialGraph/ArrayNames",
+      "type": "OmniGraphNode",
+      "schemas": [],
+      "attributes": {
+        "inputs:arraySize": 2,
+        "inputs:arrayType": "token[]",
+        "inputs:input0": null,
+        "inputs:input1": "right_wheel_joint",
+        "node:type": "omni.graph.nodes.ConstructArray",
+        "node:typeVersion": 1
+      },
+      "relationships": {}
+    }
+  ],
+  "dependencies": []
+}

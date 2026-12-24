@@ -1,0 +1,246 @@
+829:  -> 'omni.kit.livestream.app' = { version='^' } selected: [omni.kit.livestream.app-10.4.1]
+832:  -> 'omni.kit.livestream.webrtc' = { version='^' } selected: [omni.kit.livestream.webrtc-10.7.3]
+834:  -> 'omni.kit.livestream.core' = { version='^' } selected: [omni.kit.livestream.core-10.5.0]
+886:  -> 'omni.physx.asset_validator' = { version='^' } selected: [omni.physx.asset_validator-110.4.4]
+955:  -> 'omni.physx.bundle' = { version='^' } selected: [omni.physx.bundle-110.4.4]
+1032:  -> 'omni.physx.asset_validator' = { version='=110.4.4' } selected: [omni.physx.asset_validator-110.4.4]
+1033:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+1036:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1038:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1039:  -> 'omni.physx.vehicle' = { version='=110.4.4' } selected: [omni.physx.vehicle-110.4.4]
+1040:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1043:  -> 'omni.physx.cct' = { version='=110.4.4' } selected: [omni.physx.cct-110.4.4]
+1044:  -> 'omni.physx.camera' = { version='=110.4.4' } selected: [omni.physx.camera-110.4.4]
+1045:  -> 'omni.physx.supportui' = { version='=110.4.4' } selected: [omni.physx.supportui-110.4.4]
+1046:  -> 'omni.physx.graph' = { version='=110.4.4' } selected: [omni.physx.graph-110.4.4]
+1052:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+1058:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1067:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1074:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1077:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1082:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1087:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1088:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1094:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1095:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1096:  -> 'omni.physx.vehicle' = { version='=110.4.4' } selected: [omni.physx.vehicle-110.4.4]
+1097:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1102:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1103:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1104:  -> 'omni.physx.demos' = { version='=110.4.4' } selected: [omni.physx.demos-110.4.4]
+1114:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1117:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1121:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1151:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1154:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1394:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+1399:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+1403:  -> 'omni.physx.ui' = { version='=110.4.4' } selected: [omni.physx.ui-110.4.4]
+1538:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+1921:  -> 'omni.physx.commands' = { version='~110.4' } selected: [omni.physx.commands-110.4.4]
+1927:  -> 'omni.physx' = { version='~110.4' } selected: [omni.physx-110.4.4]
+2067:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2198:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2280:  -> 'omni.physx.commands' = { version='^' } selected: [omni.physx.commands-110.4.4]
+2283:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+2566:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2631:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+2674:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2718:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2830:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+2947:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3006:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3018:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3033:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3042:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3051:  -> 'omni.physx.ui' = { version='=110.4.4' optional=true  } selected: [omni.physx.ui-110.4.4]
+3057:  -> 'omni.physx.commands' = { version='=110.4.4' } selected: [omni.physx.commands-110.4.4]
+3066:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3102:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3211:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3320:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3335:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+3854:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3865:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+3875:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3886:  -> 'omni.physx' = { version='=110.4.4' } selected: [omni.physx-110.4.4]
+3895:  -> 'omni.physx.cooking' = { version='=110.4.4' } selected: [omni.physx.cooking-110.4.4]
+3896:  -> 'omni.physx.foundation' = { version='=110.4.4' } selected: [omni.physx.foundation-110.4.4]
+3901:  -> 'omni.physx.foundation' = { version='=110.4.4' } selected: [omni.physx.foundation-110.4.4]
+3909:  -> 'omni.physx.gpu' = { version='=110.4.4' } selected: [omni.physx.gpu-110.4.4]
+5739: 2026-11-23T09:48:10Z [13,313ms] [Info] [omni.physx.foundation.plugin] IOptionalCuda: CUDA already initialized by another component (1 device(s) visible pre-init); skipping cuInit.
+5740: 2026-11-23T09:48:10Z [13,313ms] [Info] [omni.physx.foundation.plugin] IOptionalCuda: CUDA available (1 device, 48511 MiB device memory).
+5741: 2026-11-23T09:48:10Z [13,313ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+5742: 2026-11-23T09:48:10Z [13,313ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: CUDA device 0 found via Driver API.
+5743: 2026-11-23T09:48:10Z [13,313ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: cudaDeviceCheck result: GPU available (cached for process lifetime).
+5768: 2026-11-23T09:48:10Z [13,333ms] [Info] [omni.physx.plugin]
+5798: 2026-11-23T09:48:10Z [13,350ms] [Info] [omni.physx.tensors.plugin] omni.physx.tensors tensorsInit() starting...
+5800: 2026-11-23T09:48:10Z [13,350ms] [Info] [omni.physx.tensors.plugin] Registered simulation backend 'physx'
+5908:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+5917:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+5928:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+5931:  -> 'omni.physx.cooking' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cooking-110.4.4]
+5932:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+5940:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+5950:  -> 'omni.physx.gpu' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.gpu-110.4.4]
+9105:  -> 'omni.physx' = { version='~110.4' } selected: [omni.physx-110.4.4]
+9106:  -> 'omni.physx.commands' = { version='~110.4' } selected: [omni.physx.commands-110.4.4]
+9242:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9371:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9456:  -> 'omni.physx.commands' = { version='^' } selected: [omni.physx.commands-110.4.4]
+9457:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+9739:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9803:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+9847:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9888:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+9991:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10121:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10179:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10194:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+10205:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+10216:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10225:  -> 'omni.physx.ui' = { version='=110.4.4' optional=true  } selected: [omni.physx.ui-110.4.4]
+10248:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+10249:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+10278:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+10386:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10494:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+10509:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+11027:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+11107:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+11116:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+11127:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+11130:  -> 'omni.physx.cooking' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cooking-110.4.4]
+11131:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+11139:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+11149:  -> 'omni.physx.gpu' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.gpu-110.4.4]
+12718: 2026-11-23T09:48:21Z [24,184ms] [Info] [omni.physxdemos] https://omniverse-content-staging.s3.us-west-2.amazonaws.com/DoNotDelete/PhysicsDemoAssets/Versioned/
+14112: 2026-11-23T09:48:22Z [24,802ms] [Info] [omni.kit.livestream.webrtc.plugin] Processed static resize of video stream to 1440x900
+14113: 2026-11-23T09:48:22Z [24,802ms] [Info] [omni.kit.livestream.webrtc.plugin] Starting WebRTC stream with dynamic resizing allowed, which could result in inferior streaming performance.
+14119: 2026-11-23T09:48:22Z [25,020ms] [Info] [omni.kit.livestream.app.plugin] Started primary stream server on signal port 49200 and stream port 48100
+14158: 2026-11-23T09:48:22Z [25,122ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+14159: 2026-11-23T09:48:22Z [25,122ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+14160: 2026-11-23T09:48:22Z [25,122ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+14161: 2026-11-23T09:48:22Z [25,122ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Retained primary CUDA context 0x6173269f02a0 for device ordinal 0.
+16552:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+16581:  -> 'omni.kit.livestream.app' = { version='^' } selected: [omni.kit.livestream.app-10.4.1]
+16585:  -> 'omni.kit.livestream.webrtc' = { version='^' } selected: [omni.kit.livestream.webrtc-10.7.3]
+16588:  -> 'omni.kit.livestream.core' = { version='^' } selected: [omni.kit.livestream.core-10.5.0]
+16670:  -> 'omni.physx.asset_validator' = { version='^' } selected: [omni.physx.asset_validator-110.4.4]
+16671:  -> 'omni.physx.bundle' = { version='^' } selected: [omni.physx.bundle-110.4.4]
+16791:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16792:  -> 'omni.physx.asset_validator' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.asset_validator-110.4.4]
+16793:  -> 'omni.physx.camera' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.camera-110.4.4]
+16794:  -> 'omni.physx.cct' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cct-110.4.4]
+16795:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+16796:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16797:  -> 'omni.physx.graph' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.graph-110.4.4]
+16798:  -> 'omni.physx.supportui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.supportui-110.4.4]
+16799:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16800:  -> 'omni.physx.vehicle' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.vehicle-110.4.4]
+16821:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16822:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+16823:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16831:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16832:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16841:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16842:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16843:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16849:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16850:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16851:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16852:  -> 'omni.physx.vehicle' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.vehicle-110.4.4]
+16857:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16858:  -> 'omni.physx.demos' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.demos-110.4.4]
+16859:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16869:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16870:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+16877:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16907:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+16908:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+17161:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+17162:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+17163:  -> 'omni.physx.ui' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.ui-110.4.4]
+17300:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17692:  -> 'omni.physx' = { version='~110.4' } selected: [omni.physx-110.4.4]
+17693:  -> 'omni.physx.commands' = { version='~110.4' } selected: [omni.physx.commands-110.4.4]
+17829:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+17958:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18043:  -> 'omni.physx.commands' = { version='^' } selected: [omni.physx.commands-110.4.4]
+18044:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+18326:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18390:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+18434:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18475:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18578:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18708:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18767:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18782:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+18793:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+18804:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+18813:  -> 'omni.physx.ui' = { version='=110.4.4' optional=true  } selected: [omni.physx.ui-110.4.4]
+18836:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+18837:  -> 'omni.physx.commands' = { version='=110.4.4+110.4.0.cp312.u7f4' } selected: [omni.physx.commands-110.4.4]
+18866:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+18974:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+19082:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+19097:  -> 'omni.physx' = { version='^' } selected: [omni.physx-110.4.4]
+19615:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+19695:  -> 'omni.physx.tensors' = { version='^' } selected: [omni.physx.tensors-110.4.4]
+19704:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+19715:  -> 'omni.physx' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx-110.4.4]
+19718:  -> 'omni.physx.cooking' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.cooking-110.4.4]
+19719:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+19727:  -> 'omni.physx.foundation' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.foundation-110.4.4]
+19737:  -> 'omni.physx.gpu' = { version='=110.4.4+110.4.0.lx64.r.cp312.u7f4' } selected: [omni.physx.gpu-110.4.4]
+29173: 2026-11-23T09:54:37Z [400,107ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing 11 signaling headers
+29174: 2026-11-23T09:54:37Z [400,211ms] [Info] [omni.kit.livestream.webrtc.plugin] Processed static resize of video stream to 1920x1080
+29175: 2026-11-23T09:54:37Z [400,213ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 1920x1080
+29176: 2026-11-23T09:54:37Z [400,414ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvStreamer
+29177: 2026-11-23T09:54:37Z [400,415ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: resize
+29178: 2026-11-23T09:54:37Z [400,415ms] [Warning] [omni.kit.livestream.webrtc.plugin] Processing dynamic resize of video stream with desired extents 1920x983 that are invalid so they have been adjusted to 1920x982 in order to satisfy all the following criteria:
+29184: 2026-11-23T09:54:37Z [400,416ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: config
+29185: 2026-11-23T09:54:37Z [400,430ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 1920x982
+29186: 2026-11-23T09:54:37Z [400,539ms] [Info] [omni.kit.livestream.webrtc.plugin] Client connected to WebRTC server
+29187: 2026-11-23T09:54:38Z [400,920ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvGridSvc:NGS
+29188: 2026-11-23T09:55:55Z [477,910ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29189: 2026-11-23T09:55:55Z [477,927ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29190: 2026-11-23T09:55:55Z [477,944ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29191: 2026-11-23T09:55:55Z [477,960ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29192: 2026-11-23T09:55:55Z [477,974ms] [Info] [omni.kit.livestream.webrtc.plugin] Client disconnected from WebRTC server
+29193: 2026-11-23T09:56:02Z [485,533ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing 11 signaling headers
+29194: 2026-11-23T09:56:02Z [485,575ms] [Info] [omni.kit.livestream.webrtc.plugin] Processed static resize of video stream to 1920x1080
+29195: 2026-11-23T09:56:02Z [485,582ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 1920x1080
+29196: 2026-11-23T09:56:03Z [485,764ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvStreamer
+29197: 2026-11-23T09:56:03Z [485,764ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: resize
+29198: 2026-11-23T09:56:03Z [485,764ms] [Warning] [omni.kit.livestream.webrtc.plugin] Processing dynamic resize of video stream with desired extents 1920x983 that are invalid so they have been adjusted to 1920x982 in order to satisfy all the following criteria:
+29204: 2026-11-23T09:56:03Z [485,764ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: config
+29205: 2026-11-23T09:56:03Z [485,766ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 1920x982
+29206: 2026-11-23T09:56:03Z [485,857ms] [Info] [omni.kit.livestream.webrtc.plugin] Client connected to WebRTC server
+29207: 2026-11-23T09:56:03Z [486,235ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvGridSvc:NGS
+29208: 2026-11-23T09:56:28Z [511,212ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29209: 2026-11-23T09:56:28Z [511,228ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29210: 2026-11-23T09:56:28Z [511,245ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29211: 2026-11-23T09:56:28Z [511,262ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29212: 2026-11-23T09:56:28Z [511,275ms] [Info] [omni.kit.livestream.webrtc.plugin] Client disconnected from WebRTC server
+29213: 2026-11-23T09:56:56Z [539,466ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing 11 signaling headers
+29214: 2026-11-23T09:56:56Z [539,528ms] [Info] [omni.kit.livestream.webrtc.plugin] Processed static resize of video stream to 1920x1080
+29215: 2026-11-23T09:56:56Z [539,534ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 1920x1080
+29216: 2026-11-23T09:56:57Z [539,733ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvStreamer
+29217: 2026-11-23T09:56:57Z [539,733ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: resize
+29218: 2026-11-23T09:56:57Z [539,733ms] [Warning] [omni.kit.livestream.webrtc.plugin] Processing dynamic resize of video stream with desired extents 1920x983 that are invalid so they have been adjusted to 1920x982 in order to satisfy all the following criteria:
+29224: 2026-11-23T09:56:57Z [539,733ms] [Info] [omni.kit.livestream.webrtc.plugin] Processing custom stream message of type: config
+29225: 2026-11-23T09:56:57Z [539,734ms] [Info] [omni.kit.livestream.app.plugin] Resizing app window to 1920x982
+29226: 2026-11-23T09:56:57Z [539,838ms] [Info] [omni.kit.livestream.webrtc.plugin] Client connected to WebRTC server
+29227: 2026-11-23T09:56:57Z [540,223ms] [Info] [omni.kit.livestream.webrtc.plugin] Could not process custom message with unknown recipient: NvGridSvc:NGS
+29234: 2026-11-23T09:57:20Z [563,226ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+29235: 2026-11-23T09:57:20Z [563,226ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+29241: 2026-11-23T13:14:16Z [12,379,630ms] [Info] [isaacsim.core.simulation_manager.plugin] onStop: Cleared time samples
+29247: 2026-11-23T13:14:16Z [12,379,643ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: 1 CUDA device(s) available, selecting device 0 (active context).
+29248: 2026-11-23T13:14:16Z [12,379,643ms] [Info] [omni.physx.foundation.plugin] PhysXFoundation: Direct CUDA query selected device ordinal: 0
+29249: 2026-11-23T13:14:16Z [12,379,643ms] [Info] [omni.physx.foundation.plugin] Using CUDA device ordinal 0.
+29257: 2026-11-23T13:14:19Z [12,382,240ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29258: 2026-11-23T13:14:19Z [12,382,257ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29259: 2026-11-23T13:14:19Z [12,382,273ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29260: 2026-11-23T13:14:19Z [12,382,290ms] [Error] [omni.kit.livestream.webrtc.plugin] NVST Error: NVST_R_BUSY
+29261: 2026-11-23T13:14:19Z [12,382,304ms] [Info] [omni.kit.livestream.webrtc.plugin] Client disconnected from WebRTC server

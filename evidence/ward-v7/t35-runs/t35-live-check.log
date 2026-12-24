@@ -1,0 +1,64 @@
+T35 LAN_HOST — ROS 2 startup diagnostics
+
+1795861101.5742880040 runs/20261128_181821_575019SELF CHECK runs/20261208_193653_078023/selfcheck.log--------啟動環境與設定檔--------
+PASS  T35 ROS 2 Humble | Ubuntu 22.04 / Humble
+PASS  ros2 executable
+PASS  relay authentication key | /T35_HOME/Desktop/V66_T35_DualNav_Ward/ward_relay.key
+FAIL  scene vehicle profile | /T35_HOME/Desktop/V66_T35_DualNav_Ward/ward_vehicle_profile.custormrobot_v3.json
+有必要項目未通過，程序尚未啟動。依 FAIL 項目補齊後重試。
+
+Rechecking with ward_vehicle_profile.customrobot_v3.json ...
+
+
+使用正確檔名重跑 T35 自檢
+PASS  T35 ROS 2 Humble | Ubuntu 22.04 / Humble
+PASS  relay authentication key | /T35_HOME/Desktop/V66_T35_DualNav_Ward/ward_relay.key
+PASS  scene vehicle profile | /T35_HOME/Desktop/V66_T35_DualNav_Ward/ward_vehicle_profile.customrobot_v3.json
+PASS  ROS package slam_toolbox | /opt/ros/humble/share/slam_toolbox
+PASS  ROS package nav2_bringup | /opt/ros/humble/share/nav2_bringup
+PASS  ROS package rviz2 | /opt/ros/humble/share/rviz2
+PASS Correct vehicle profile V7_sickroom
+PASS Nav2 / SLAM configuration generation
+待驗證：RTX 5880 Isaac Sim 主機 IP、relay 即時配對、建圖資料流。
+目標 Isaac Sim 主機（RTX 5880）：LAN_HOST
+T35 已在 GNOME Terminal 執行建圖啟動指令
+RUN /T35_HOME/Desktop/V66_T35_DualNav_Ward/runs/20261208_194426_039077
+[selfcheck] PASS  新車體設定 | V7_sickroom
+[relay] T35 dialing LAN_HOST:17662 (UDP)
+T35 已通過必要自檢，進入感測器階段後逾時
+[selfcheck] FAIL 雙向連線 | LAN_HOST:17662 沒有 relay 狀態回報
+[selfcheck] FAIL /clock、/scan、/odom | 等待新訊息
+正在從 T35 測試 ping 及 UDP 17662 回覆。
+[網路] PASS ping LAN_HOST，2/2 回覆，0% 封包遺失
+[relay] FAIL LAN_HOST:17662，收到 0 個 UDP 回包
+下一步：核對 5880 上 Isaac Sim 的 relay 監聽、啟動日誌及模擬容器的 UDP 連通性。
+[Isaac Sim] PASS 正在播放，relay 顯示 listening UDP 17662，雷達產生 720 束
+[Isaac Sim] 面板仍顯示 no T35 link
+[Windows 串流客戶端] 確認連線目標為 LAN_HOST
+[Isaac Sim] PASS UDP 17662 綁定 0.0.0.0，往 T35 的來源 IP 為 LAN_HOST
+[relay] PASS T35 與 Isaac Sim 使用同一金鑰指紋
+[Isaac Sim] 尚未記錄 T35 配對來源
+[relay] 開始以同一對 IP 和 UDP 埠測試雙向傳輸
+[T35 UDP] 已送出 214 次，收到 Isaac Sim 測試封包 0 次，收到驗證回覆 0 次
+[Isaac Sim] 尚待接收端計數，雙向同步測試結果待確認
+[同步重測] T35 已從本地 UDP 17662 啟動測試
+[同步重測] PASS 收到 Isaac Sim 已驗證回覆，V7_sickroom，playing=True，sensor_ready=True
+[Isaac Sim] PASS 接收監測收到 387 個 T35 封包，loopback 收到 1 個
+[正式啟動] 使用自動來源埠重現配對失敗
+[正式啟動] T35 的 ward_relay.py 已備份並固定來源 UDP 17662
+[正式啟動] PASS 雙向配對、模擬時鐘、720 束 /scan、/odom
+[正式啟動] PASS 零速指令與停穩
+[SLAM] PASS /map | 123 × 104 @ 0.050 m，地圖驗收返回 0
+[RUN] /T35_HOME/Desktop/V66_T35_DualNav_Ward/runs/20261208_200154_830352
+[RViz2] 硬體與軟體渲染均收到 123 × 104 的地圖資料，兩者日誌都出現 GLSL sampler 訊息。
+[狀態] T35 正式建圖程序已留在 GNOME Terminal，SLAM 與 RViz2 程序仍在運行。
+[續修] RTX 5880 已安裝正式 UDP keepalive，正常啟動不需額外雙向診斷程式。
+[T35] Stop/Play 後發生模擬時間回跳，舊工作階段仍持有約 202.2 s 的 odom。
+[備份] 舊圖位於 runs/20261208_202043_460034/before_clock_restart_20261208_204049/。
+[驗收] 新工作階段 runs/20261208_204409_419755/ 通過配對、720 束 /scan、/odom、TF 及 /map。
+[RViz] 正式啟動已套用 shader 修正，實際視窗已繪出 124 × 104 格地圖，沒有 GLSL link 錯誤。
+[導航驗收] 清理 20:53 工作階段殘留的 slam_toolbox（PID 18089），當前地圖驗收恢復為單一發布者並返回 0。
+[導航驗收] 後續 /odom 停在約 197.783 s，當時 /scan 約 210.983 s。control.log 記錄輪速時間戳重置或資料缺口，里程計停更。
+[定位] T35 新工作階段 runs/20261208_214020_555236/ 載入既有 runs/20261208_210935_326421/v66_ward_map.yaml，Map Server 為唯一發布者，地圖 129 × 105，解析度 0.05 m。
+[定位] 雷達、輪速、里程計與停穩自檢通過，AMCL 等待 RViz 2D Pose Estimate。
+［關閉清理］T35 啟動器已更新，測試確認父程序先退出後仍會清理其程序群組。現有定位工作階段繼續運行。

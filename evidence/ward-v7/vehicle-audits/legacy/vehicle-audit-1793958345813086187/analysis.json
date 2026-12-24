@@ -1,0 +1,147 @@
+{
+  "input": "C:\\Users\\jinyu\\Documents\\ChatGPT\\子計畫四\\vehicle_audit_1793958345813086187.zip",
+  "sha256": "ba4c77b3855de1bf6a90ae55f02daec479acb711580e37d9d505152ecbade817",
+  "original_checks": 86,
+  "original_failed": [
+    {
+      "name": "passive_caster:rear_left_caster_swivel_joint",
+      "status": "FAIL",
+      "actual": {
+        "drive:angular:physics:damping": 0.0003490060043986887,
+        "drive:angular:physics:maxForce": 0.10000000149011612,
+        "drive:angular:physics:stiffness": 0.0,
+        "drive:angular:physics:targetPosition": 0.0,
+        "drive:angular:physics:targetVelocity": 0.0,
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": false,
+        "physics:excludeFromArticulation": false,
+        "physics:jointEnabled": true,
+        "physics:localPos0": [
+          -0.25699999928474426,
+          0.19750000536441803,
+          0.09254545718431473
+        ],
+        "physics:localPos1": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-inf",
+        "physics:upperLimit": "inf"
+      },
+      "expected": "no active angular drive"
+    },
+    {
+      "name": "passive_caster:rear_right_caster_swivel_joint",
+      "status": "FAIL",
+      "actual": {
+        "drive:angular:physics:damping": 0.00034906598739326,
+        "drive:angular:physics:maxForce": 0.10000000149011612,
+        "drive:angular:physics:stiffness": 0.0,
+        "drive:angular:physics:targetPosition": 0.0,
+        "drive:angular:physics:targetVelocity": 0.0,
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": false,
+        "physics:excludeFromArticulation": false,
+        "physics:jointEnabled": true,
+        "physics:localPos0": [
+          -0.25699999928474426,
+          -0.19750000536441803,
+          0.09254545718431473
+        ],
+        "physics:localPos1": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-inf",
+        "physics:upperLimit": "inf"
+      },
+      "expected": "no active angular drive"
+    },
+    {
+      "name": "passive_caster:front_right_caster_swivel_joint",
+      "status": "FAIL",
+      "actual": {
+        "drive:angular:physics:damping": 0.00034906598739326,
+        "drive:angular:physics:maxForce": 0.10000000149011612,
+        "drive:angular:physics:stiffness": 0.0,
+        "drive:angular:physics:targetPosition": 0.0,
+        "drive:angular:physics:targetVelocity": 0.0,
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": false,
+        "physics:excludeFromArticulation": false,
+        "physics:jointEnabled": true,
+        "physics:localPos0": [
+          0.23149999976158142,
+          -0.19699999690055847,
+          0.09254545718431473
+        ],
+        "physics:localPos1": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-inf",
+        "physics:upperLimit": "inf"
+      },
+      "expected": "no active angular drive"
+    },
+    {
+      "name": "lidar_mount_translation",
+      "status": "FAIL",
+      "actual": [
+        -0.22175002098083496,
+        0.0,
+        0.2819998264312744
+      ],
+      "expected": [
+        -0.23,
+        0,
+        0.345
+      ]
+    }
+  ],
+  "live_sample_count": 0,
+  "callback_count": 0,
+  "runtime_recording_error": null,
+  "runtime_inference": "No runtime attachment/Play-state provenance in old report. Cannot distinguish export before Play from waiting for an unavailable manager view.",
+  "measured_track_m": 0.47696682810783364,
+  "lidar_actual_xyz": [
+    -0.22175002098083496,
+    0.0,
+    0.2819998264312744
+  ],
+  "lidar_expected_xyz": [
+    -0.23,
+    0,
+    0.345
+  ],
+  "lidar_delta_m": [
+    0.008249979019165049,
+    0.0,
+    -0.06300017356872556
+  ],
+  "policy_correction": "3 passive_caster failures were overly strict: zero-target, zero-stiffness damping is not active steering. Damping asymmetry remains a warning; no causal claim.",
+  "physics_60_hz": "USD setting only; callback/manager agreement is NOT_TESTED",
+  "direct_drive_physics": "Both joints: stiffness0, damping100, maxForce5. No actual wheel velocity data available.",
+  "world_motion": "NOT_RECORDED",
+  "traction": "NOT_TESTED",
+  "SLAM": "NOT_TESTED",
+  "navigation": "NOT_STARTED"
+}
