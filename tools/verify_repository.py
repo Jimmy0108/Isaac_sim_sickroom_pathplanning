@@ -23,8 +23,8 @@ def main():
         if data.startswith(b'version https://git-lfs.github.com/spec/v1'):
             errors.append(f"LFS pointer only, run git lfs pull: {entry['path']}")
             continue
-        elif hashlib.sha256(data).hexdigest() != entry['sha256']:
-            errors.append(f"Source hash differs: {entry['path']}")
+        if len(data) != entry['bytes'] or hashlib.sha256(data).hexdigest() != entry['sha256']:
+            errors.append(f"Source size or hash differs: {entry['path']}")
 
     runtime = ROOT/'navigation/v66'
     release = json.loads((runtime/'RELEASE_MANIFEST_2_0.json').read_text(encoding='utf-8'))
@@ -40,8 +40,12 @@ def main():
     sensitive = re.compile(r'(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|AKIA[A-Z0-9]{16}|-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----)')
     for path in files:
         try:
-            if path.read_bytes().startswith(b'version https://git-lfs.github.com/spec/v1'):
-                continue
+            with path.open('rb') as stream:
+                if stream.read(64).startswith(b'version https://git-lfs.github.com/spec/v1'):
+                    message = f"LFS pointer only, run git lfs pull: {path.relative_to(ROOT).as_posix()}"
+                    if message not in errors:
+                        errors.append(message)
+                    continue
             if path.suffix == '.py':
                 value = path.read_text(encoding='utf-8-sig')
                 ast.parse(value, filename=str(path))
