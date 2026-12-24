@@ -2,7 +2,7 @@
 
 [![V6.2](https://img.shields.io/badge/V6.2-27%20trials-22588A)](v6/results/index.csv) [![V7.1](https://img.shields.io/badge/V7.1-72%20trials-126458)](v71/results/index.csv) [![Source](https://img.shields.io/badge/Isaac%20Sim-simulation-58632B)](v71/src/HANDOFF.md)
 
-這裡保存兩次 Isaac Sim 模擬批次，共 99 筆。每個條件各跑一次。兩批使用原病房車體，與 [OpenArm D4.1](https://github.com/Jimmy0108/Isaac_sim_sickroom_pathplanning/tree/codex/jimmybot-openarm/robots/openarm) 分開。未收錄實機量測。
+這裡保存兩次 Isaac Sim 模擬批次，共 99 筆。每個條件各跑一次。兩批均使用原病房車體。未收錄實機量測。
 
 | 批次 | 控制器與方向 | 下載分析 | 檢查來源 |
 | --- | --- | --- | --- |
