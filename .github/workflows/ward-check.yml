@@ -18,5 +18,11 @@ jobs:
         with:
           persist-credentials: false
           lfs: false
+          fetch-depth: 0
+      - name: Protect historical evidence against coordinated changes
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 -I .github/check_baseline.py
       - name: Check Ward links, sources and paired settings
         run: python3 tools/check_ward.py
