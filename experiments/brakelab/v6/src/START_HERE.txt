@@ -1,0 +1,14 @@
+﻿Brake Lab V6｜完整病房急煞實驗
+請將整包解壓到新的可寫入資料夾，保留目錄結構。無需 T35 或 ROS。
+1. 開啟 Brake30.usda，保持 Stop。Ward_CustomRobot_v3.usd 是模型底層，請勿改名。
+2. Script Editor 貼上以下三行，按 Ctrl+Enter。
+from pathlib import Path
+import omni.usd, runpy
+runpy.run_path(str(Path(omni.usd.get_context().get_stage().GetRootLayer().realPath).with_name("ward_brake_v6.py")), run_name="__main__")
+
+3. 核對 PLAN_27.csv 後才按 AUTO 27。每套各跑九組，每組一次。按鈕會自動輪替 B0、B1、B2，覆蓋單次選單。無需另外按 Play。請勿同時啟動其他控制腳本。
+批次自動切換收臂、雙手前舉、雙手側舉和每手 0、5、10 kg。開始前看到橘色負重是正常的，實際重量會於各次開始時套用。
+預設起步加速度 0.2 m/s²，0.9 m/s、指令減速度 2 m/s²、每輪 5 N·m、每肩 150 N·m。試驗暫時停用病房家具與牆面，保留原地板。停止後恢復。不要將測試中狀態另存為原場景。
+4. 等待 BATCH DONE，檢查 COMPLETE 數量。結果位於同層 brake_data_v6/BrakeLab_V6_session_*.zip，含 index.csv、velocity.html 及各次原始數據。STOP / reset 中斷後可按 Resume 繼續。未完成時請保留整個 brake_data_v6。
+僅供模擬，ZMP 為模型估算。詳見 HANDOFF.md。
+5. 先查看 contact_index.csv 的 warnings 和煞車配對數。第一組完成時有量測警告會暫停，請保留 _partial.zip。馬達規格未提供時只記錄輪軸機械能。請見 HANDOFF.md 的事後補算方法。

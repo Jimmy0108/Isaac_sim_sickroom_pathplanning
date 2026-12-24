@@ -3,7 +3,7 @@ name: Ward source checks
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, codex/brakelab-experiments]
   workflow_dispatch:
 
 permissions:
@@ -20,3 +20,5 @@ jobs:
           lfs: false
       - name: Check Ward links, sources and paired settings
         run: python3 tools/check_ward.py
+      - name: Verify branch records and source files
+        run: python3 experiments/brakelab/check.py

@@ -1,3 +1,15 @@
+# BrakeLab · 負重急煞與穩定性實驗
+
+[實驗與重現指南](experiments/brakelab/README.md) · [27 組 Excel](experiments/brakelab/v6/results/V6_27.xlsx) · [72 組 Excel](experiments/brakelab/v71/results/V7.1_72_Lift.xlsx) · [原始紀錄](experiments/brakelab/v71/raw/)
+
+兩次 Isaac Sim 模擬共 99 組。V6.2 保存 27 組摘要和時序，V7.1 保存 72 組前進與倒車原始紀錄。下圖為 V6.2 模擬資料。
+
+![BrakeLab · 負重急煞與穩定性實驗](experiments/brakelab/v6/results/02_Figure6.png)
+
+> 大型檔案使用 Git LFS。請先參閱[本分支操作說明](experiments/brakelab/README.md)。下方為原版病房 V7 的操作與驗證紀錄，請分開使用兩套設定。
+
+---
+
 <div align="center">
 
 # Isaac Sim 病房 AMR 導航

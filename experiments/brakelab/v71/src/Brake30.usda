@@ -1,0 +1,197 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./Ward_CustomRobot_v3.usd@
+    ]
+    timeCodesPerSecond = 180
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "ActionGraph" (
+        active = false
+    )
+    {
+    }
+
+    over "LocalROSDrive" (
+        active = false
+    )
+    {
+    }
+
+    over "AGV_configured_v66"
+    {
+        double3 xformOp:translate = (2.35, 0.14484572910698956, -4.152694399542548)
+
+        over "CustomRobot_v3"
+        {
+            over "Geometry"
+            {
+                over "world"
+                {
+                    over "base_link"
+                    {
+                        over "turret_link"
+                        {
+                            over "lift_left_link"
+                            {
+                                double3 xformOp:translate = (-0.19499999284744263, 3.9024298657992784e-14, 0.773088002204895)
+
+                                over "base_link_L"
+                                {
+                                    over "arm_link1_L"
+                                    {
+                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                        double3 xformOp:translate = (-1.1940399840745797e-13, -1.2512213487525514e-13, 0.08900000154972076)
+
+                                        over "arm_link2_L"
+                                        {
+                                            quatf xformOp:orient = (0.70710677, -1.2043706e-17, -0.70710677, 1.2043706e-17)
+                                            double3 xformOp:translate = (1.1934900225225864e-13, 0.04149999842047691, 0.10360000282526016)
+
+                                            over "arm_link3_L"
+                                            {
+                                                over "arm_link4_L"
+                                                {
+                                                    over "arm_link5_L"
+                                                    {
+                                                        over "arm_link6_L"
+                                                        {
+                                                            over "arm_link7_L"
+                                                            {
+                                                                over "wrist_link1_L"
+                                                                {
+                                                                    over "palm_link_L"
+                                                                    {
+                                                                        point3f physics:centerOfMass = (0.00012816816, 0.00023336268, 0.00042987082)
+                                                                        float3 physics:diagonalInertia = (0.042405237, 0.04272189, 0.04275077)
+                                                                        float physics:mass = 15.160421
+                                                                        quatf physics:principalAxes = (-0.48055398, -0.36860612, -0.3637893, 0.7077109)
+
+                                                                        def Cube "Payload15"
+                                                                        {
+                                                                            color3f[] primvars:displayColor = [(1, 0.35, 0.04)]
+                                                                            double size = 0.13
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            over "lift_right_link"
+                            {
+                                double3 xformOp:translate = (0.19499999284744263, -9.992010397999961e-16, 0.773088002204895)
+
+                                over "base_link_R"
+                                {
+                                    over "arm_link1_R"
+                                    {
+                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                        double3 xformOp:translate = (1.1940399840745797e-13, -1.2512213487525514e-13, 0.08900000154972076)
+
+                                        over "arm_link2_R"
+                                        {
+                                            quatf xformOp:orient = (0.70710677, 0, 0.70710677, 0)
+                                            double3 xformOp:translate = (-1.1934900225225864e-13, 0.04149999842047691, 0.10360000282526016)
+
+                                            over "arm_link3_R"
+                                            {
+                                                over "arm_link4_R"
+                                                {
+                                                    over "arm_link5_R"
+                                                    {
+                                                        over "arm_link6_R"
+                                                        {
+                                                            over "arm_link7_R"
+                                                            {
+                                                                over "wrist_link1_R"
+                                                                {
+                                                                    over "palm_link_R"
+                                                                    {
+                                                                        point3f physics:centerOfMass = (-0.00012816816, 0.00023336268, 0.00042987082)
+                                                                        float3 physics:diagonalInertia = (0.042405237, 0.04272189, 0.04275077)
+                                                                        float physics:mass = 15.160421
+                                                                        quatf physics:principalAxes = (0.7077109, 0.3637893, 0.36860612, -0.48055398)
+
+                                                                        def Cube "Payload15"
+                                                                        {
+                                                                            color3f[] primvars:displayColor = [(1, 0.35, 0.04)]
+                                                                            double size = 0.13
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "Physics"
+            {
+                over "lift_left_joint"
+                {
+                    float drive:linear:physics:targetPosition = 0.4
+                    float state:linear:physics:position = 0.4
+                }
+
+                over "arm_joint1_L"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "arm_joint2_L"
+                {
+                    float drive:angular:physics:targetPosition = 90
+                    float state:angular:physics:position = 90
+                }
+
+                over "lift_right_joint"
+                {
+                    float drive:linear:physics:targetPosition = 0.4
+                    float state:linear:physics:position = 0.4
+                }
+
+                over "arm_joint1_R"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "arm_joint2_R"
+                {
+                    float drive:angular:physics:targetPosition = 90
+                    float state:angular:physics:position = 90
+                }
+            }
+        }
+    }
+}
+
+over "PhysicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI"]
+)
+{
+    int physxScene:timeStepsPerSecond = 180
+}
+

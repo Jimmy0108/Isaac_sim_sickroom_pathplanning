@@ -1,0 +1,16 @@
+﻿Brake Lab V7.1｜Isaac Sim 模擬專用
+
+將 BrakeLab_V71_Full.zip 與 Open_BrakeLab_V71.py 放在 /workspace/。
+先儲存目前場景、停止播放。在 Script Editor 執行
+import runpy
+runpy.run_path("/workspace/Open_BrakeLab_V71.py", run_name="__main__")
+
+等 Ward | Brake Lab v7.1 出現。若已手動解壓，可直接開 Brake30.usda，在停止狀態執行同層 ward_brake_v71.py。
+AUTO 72 使用面板速度、減速度及扭矩，覆寫姿勢、控制器和負重。保持預設即對應 PLAN_72.csv。
+每個控制器先空載，再每手 5、10 kg。各負重依序測收臂、雙手前舉、雙手側舉。每組一次。
+按 AUTO 72 一次即可，切勿另外按 Play。不需要 T35。測試時暫時隱藏病房物件，以免干擾直線測試。
+Live data 顯示當前組別與即時數值。STOP / reset 可中止。待匯出結束後 Resume 接續最近未完成批次。
+完成後檢查 BATCH DONE、72/72 COMPLETE 及 contact_index.csv。請取回 brake_data_v71/BrakeLab_V71_session_*.zip。
+_partial.zip 是中斷紀錄。保留原始 session 資料夾以便續跑。完整病房和舊版資料不用重傳。
+
+第 1–36 組前進，第 37–72 組倒車。每組重置，手動單次測試可選 FWD 或 REV。

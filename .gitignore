@@ -30,3 +30,6 @@
 **/slam_outputs/
 **/validation_outputs/
 **/.DS_Store
+!/experiments/
+**/D4_data/
+**/brake_data_v*/

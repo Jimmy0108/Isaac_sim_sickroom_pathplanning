@@ -13,3 +13,4 @@ evidence/**/physics_clock_audit.json filter=lfs diff=lfs merge=lfs -text
 evidence/**/stop_tracking.json filter=lfs diff=lfs merge=lfs -text
 evidence/**/contact_pairs.json filter=lfs diff=lfs merge=lfs -text
 evidence/**/wheel_kinematics.json filter=lfs diff=lfs merge=lfs -text
+experiments/brakelab/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text
