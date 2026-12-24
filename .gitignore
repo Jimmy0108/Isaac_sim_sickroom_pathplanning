@@ -3,6 +3,10 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/.github/
+!/.editorconfig
+!/CITATION.cff
+!/CONTRIBUTING.md
 !/CHANGELOG.md
 !/requirements-offline.txt
 !/navigation/

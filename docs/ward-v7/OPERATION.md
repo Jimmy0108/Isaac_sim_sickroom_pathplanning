@@ -1,5 +1,16 @@
 # 病房 V7 操作手冊
 
+## 使用哪一份檔案？
+
+從 [V7 發布頁](https://github.com/Jimmy0108/Isaac_sim_sickroom_pathplanning/releases/tag/ward-v7-2026.12.10) 取得兩個安裝包，依[重現指南](REPRODUCIBILITY.md)核對雜湊。兩台主機各有一個同名資料夾，請保留各自的程式，不要互相覆蓋。
+
+| 主機 | 解壓後的工作目錄 |
+| --- | --- |
+| Isaac Sim | `Ward_V7_Isaac_20261210/`，內含場景和 `V66_T35_DualNav_Ward/` |
+| T35 | `V66_T35_DualNav_Ward/`，內含 `t35_start.py` |
+
+首次配對請在 T35 程式目錄建立 `ward_relay.key`。只將這個檔案安全複製到 Isaac Sim 端的同名程式資料夾，保留原副檔名。已有金鑰時不要重新產生。
+
 ## Isaac Sim
 
 1. 下載病房 ZIP 並整包解壓。開啟 `Ward_CustomRobot_v3.usd`，保留同層資產和 `V66_T35_DualNav_Ward/`。

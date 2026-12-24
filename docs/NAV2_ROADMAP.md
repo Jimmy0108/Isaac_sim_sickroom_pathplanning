@@ -1,5 +1,7 @@
 # 未來 ROS 2／Nav2 對照
 
+> 本頁保留歷史版本資料。使用 CustomRobot v3 與 T35 時，請從[病房 V7 文件](ward-v7/README.md)開始。
+
 目前程式在 Isaac Sim 內用純 Python 運作。後續導入 ROS 2 時，可將感測、定位、地圖、全域規劃與控制替換成 Nav2 對應元件。
 
 | 現有介面 | 未來對應 |
